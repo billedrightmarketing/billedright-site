@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /signature/
+Disallow: /client/
 
 Sitemap: https://billedright.com/sitemap.xml

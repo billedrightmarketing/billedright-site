@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billed Right client survey</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<!--
+  Client NPS survey. One page serves every quarter: Netlify rewrites
+  /client/nps/{year}-q{n} to this file and the script reads the slug from
+  the URL. Data and API are owned by Marketing Pulse; this page only
+  renders the form and posts to it.
+
+  Deliberately has no nav/footer, no Google Tag Manager and no analytics:
+  respondent details must not be logged or stored on this side. The score
+  question wording is the standard NPS wording and must not be rephrased.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --navy: #31425E; --navy-dark: #1a2535; --brand: #BA2025; --brand-dark: #941a1e;
+  --bg: #f0f4f8; --line: #d3dbe6; --muted: #5b6b82;
+}
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 16px; line-height: 1.55; color: var(--navy-dark);
+  background: var(--bg); -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; }
+.logo { display: block; height: 36px; width: auto; margin: 4px 0 20px; }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  padding: 24px 20px; box-shadow: 0 6px 24px rgba(26,37,53,.06);
+}
+h1 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800; color: var(--navy); }
+.quarter { margin: 4px 0 0; font-size: 15px; font-weight: 600; color: var(--brand); }
+.intro { margin: 14px 0 0; color: var(--navy); }
+form { margin-top: 24px; }
+.field { margin-bottom: 20px; }
+label, .q { display: block; font-weight: 600; font-size: 15px; margin-bottom: 6px; color: var(--navy-dark); }
+.q { font-size: 16px; line-height: 1.4; margin-bottom: 12px; }
+input[type="text"], input[type="email"], textarea {
+  width: 100%; font: inherit; font-size: 16px; /* 16px stops iOS zoom-on-focus */
+  padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px;
+  background: #fff; color: var(--navy-dark);
+}
+textarea { min-height: 120px; resize: vertical; }
+input:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(186,32,37,.25); border-color: var(--brand);
+}
+.helper { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+
+/* Score row: 11 tap targets; wraps to two rows (6 + 5) on a narrow phone */
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.scores { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.scores input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.scores label {
+  display: flex; align-items: center; justify-content: center; margin: 0;
+  min-height: 52px; font-size: 18px; font-weight: 700; color: var(--navy);
+  background: #fff; border: 1.5px solid var(--line); border-radius: 10px;
+  cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent;
+  transition: background .12s ease, border-color .12s ease, color .12s ease;
+}
+.scores label:hover { border-color: var(--navy); }
+.scores input:checked + label { background: var(--brand); border-color: var(--brand); color: #fff; }
+.scores input:focus-visible + label { outline: 3px solid rgba(186,32,37,.35); outline-offset: 2px; }
+@media (min-width: 520px) { .scores { grid-template-columns: repeat(11, 1fr); gap: 6px; } }
+.anchors { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; font-size: 13px; color: var(--muted); }
+.anchors span:last-child { text-align: right; }
+
+.btn {
+  width: 100%; min-height: 52px; font: inherit; font-size: 17px; font-weight: 700;
+  color: #fff; background: var(--brand); border: 0; border-radius: 10px; cursor: pointer;
+}
+.btn:hover:not(:disabled) { background: var(--brand-dark); }
+.btn:disabled { opacity: .65; cursor: not-allowed; }
+.btn.secondary { width: auto; padding: 0 24px; margin-top: 16px; }
+.error {
+  margin: 0 0 16px; padding: 10px 14px; border-radius: 8px; font-size: 14px; line-height: 1.5;
+  background: rgba(186,32,37,.08); border: 1px solid rgba(186,32,37,.25); color: var(--brand-dark);
+}
+.state { text-align: center; padding: 28px 8px; }
+.state p { margin: 0; font-size: 17px; color: var(--navy); }
+.state .sub { margin-top: 8px; font-size: 15px; color: var(--muted); }
+.state h2 { margin: 0 0 6px; font-size: 22px; color: var(--navy); }
+.hp { position: absolute !important; left: -10000px !important; top: auto; width: 1px; height: 1px; overflow: hidden; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="/assets/images/billedright-logo.png" alt="Billed Right" width="246" height="72">
+
+  <main class="card" id="card">
+    <h1>Billed Right client survey</h1>
+    <p class="quarter" id="quarter" hidden></p>
+
+    <div class="state" id="state-loading" role="status"><p>Loading...</p></div>
+    <div class="state" id="state-notfound" hidden><p>We could not find this survey. Please check the link in your message.</p></div>
+    <div class="state" id="state-closed" hidden><p>This survey is closed. Thank you for your interest.</p></div>
+    <div class="state" id="state-loadfail" hidden>
+      <p>We could not load the survey. Please try again.</p>
+      <button type="button" class="btn secondary" id="retry">Try again</button>
+    </div>
+    <div class="state" id="state-thanks" hidden role="status">
+      <h2>Thank you. Your answer has been sent.</h2>
+      <p class="sub">We read every response.</p>
+    </div>
+
+    <div id="survey" hidden>
+      <p class="intro">Thank you for working with us. This takes about a minute, and your answer helps us improve.</p>
+      <form id="form" novalidate>
+        <div class="error" id="form-error" role="alert" hidden></div>
+
+        <div class="field">
+          <label for="name">Your full name</label>
+          <input type="text" id="name" name="name" required minlength="2" maxlength="120" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="practice">Your practice name</label>
+          <input type="text" id="practice" name="practice" required minlength="2" maxlength="160" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="email">Your email address</label>
+          <input type="email" id="email" name="email" required maxlength="254" autocomplete="email" inputmode="email">
+        </div>
+
+        <fieldset class="field" id="score-field">
+          <legend class="q" id="score-q">On a scale of 0 to 10, how likely are you to recommend Billed Right to a colleague or another practice?</legend>
+          <div class="scores" id="scores" role="radiogroup" aria-labelledby="score-q"></div>
+          <div class="anchors"><span>0 = Not at all likely</span><span>10 = Extremely likely</span></div>
+        </fieldset>
+
+        <div class="field">
+          <label for="comment" id="comment-label">What is the main reason for your score?</label>
+          <textarea id="comment" name="comment" maxlength="4000"></textarea>
+          <p class="helper">Optional</p>
+        </div>
+
+        <!-- Honeypot: off-screen, never tabbed to; sent as `hp`. -->
+        <div class="hp" aria-hidden="true"><input type="text" id="hp" name="hp" tabindex="-1" autocomplete="off"></div>
+
+        <button type="submit" class="btn" id="submit">Send my answer</button>
+      </form>
+    </div>
+  </main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  // Injected from the NPS_API_URL Netlify env var by build.py.
+  var API = '{{NPS_API_URL}}'.replace(/\/+$/, '');
+
+  var $ = function (id) { return document.getElementById(id); };
+  var states = ['loading', 'notfound', 'closed', 'loadfail', 'thanks'];
+
+  function show(name) {
+    states.forEach(function (s) { $('state-' + s).hidden = (s !== name); });
+    $('survey').hidden = (name !== 'survey');
+  }
+
+  var m = window.location.pathname.match(/^\/client\/nps\/([^\/?#]+)\/?$/i);
+  var slug = m ? decodeURIComponent(m[1]).toLowerCase() : '';
+
+  // ---- Score tap targets (real radios, so keyboard and screen readers work)
+  var scoresEl = $('scores');
+  for (var i = 0; i <= 10; i++) {
+    var input = document.createElement('input');
+    input.type = 'radio'; input.name = 'score'; input.id = 'score-' + i; input.value = String(i);
+    var lab = document.createElement('label');
+    lab.setAttribute('for', 'score-' + i);
+    lab.textContent = String(i);
+    scoresEl.appendChild(input);
+    scoresEl.appendChild(lab);
+  }
+
+  // ---- Follow-up label follows the score; the typed text is never touched
+  function followUpLabel(score) {
+    if (score === null) return 'What is the main reason for your score?';
+    if (score <= 6) return 'We are sorry we fell short. What could we do better?';
+    if (score <= 8) return 'What is the main reason for your score?';
+    return 'What do we do best?';
+  }
+  scoresEl.addEventListener('change', function (e) {
+    if (e.target && e.target.name === 'score') {
+      $('comment-label').textContent = followUpLabel(Number(e.target.value));
+    }
+  });
+
+  // ---- Load the quarter
+  function load() {
+    show('loading');
+    $('quarter').hidden = true;
+    if (!slug || !API || API.indexOf('{{') !== -1) {
+      show(slug ? 'loadfail' : 'notfound');
+      return;
+    }
+    fetch(API + '/quarters/' + encodeURIComponent(slug))
+      .then(function (res) {
+        if (res.status === 404) { show('notfound'); return null; }
+        if (!res.ok) throw new Error('status ' + res.status);
+        return res.json();
+      })
+      .then(function (q) {
+        if (!q) return;
+        if (q.label) { $('quarter').textContent = q.label; $('quarter').hidden = false; }
+        show(q.status === 'closed' ? 'closed' : 'survey');
+      })
+      .catch(function () { show('loadfail'); });
+  }
+  $('retry').addEventListener('click', load);
+
+  // ---- Submit
+  var form = $('form'), submitBtn = $('submit');
+
+  function formError(text) {
+    var el = $('form-error');
+    if (text) { el.textContent = text; el.hidden = false; el.scrollIntoView({ block: 'nearest' }); }
+    else { el.hidden = true; el.textContent = ''; }
+  }
+  function setBusy(busy) {
+    submitBtn.disabled = busy;
+    submitBtn.textContent = busy ? 'Sending...' : 'Send my answer';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    formError('');
+
+    var name = $('name').value.trim();
+    var practice = $('practice').value.trim();
+    var email = $('email').value.trim();
+    var checked = form.querySelector('input[name="score"]:checked');
+    var comment = $('comment').value.trim();
+
+    if (name.length < 2) { formError('Please enter your full name.'); $('name').focus(); return; }
+    if (practice.length < 2) { formError('Please enter your practice name.'); $('practice').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {
+      formError('Please enter a valid email address.'); $('email').focus(); return;
+    }
+    if (!checked) { formError('Please choose a score from 0 to 10.'); return; }
+
+    var body = {
+      quarter: slug,
+      name: name,
+      practice: practice,
+      email: email,
+      score: Number(checked.value),
+      hp: $('hp').value
+    };
+    if (comment) body.comment = comment;
+
+    setBusy(true);
+    fetch(API + '/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body)
+    })
+      .then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          return { status: res.status, data: data };
+        });
+      })
+      .then(function (r) {
+        if (r.status === 200 && r.data && r.data.ok) { show('thanks'); return; }
+        if (r.status === 404) { show('notfound'); return; }
+        if (r.status === 410) { show('closed'); return; }
+        if (r.status === 429) {
+          formError('Too many tries, please wait a few minutes and try again.');
+        } else if (r.status === 400 && r.data && r.data.error) {
+          formError(r.data.error);
+        } else {
+          formError('We could not send your answer. Please try again.');
+        }
+        setBusy(false);
+      })
+      .catch(function () {
+        // Network failure: keep everything they typed so they can retry.
+        formError('We could not send your answer. Please check your connection and try again.');
+        setBusy(false);
+      });
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>

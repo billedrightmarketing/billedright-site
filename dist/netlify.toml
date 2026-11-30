@@ -15,6 +15,15 @@
   status = 301
   force = true
 
+# Client NPS survey: every quarter (/client/nps/2026-q4 etc.) is served by
+# the one static page, which reads the quarter slug from the URL. Rewrite
+# (200), not a redirect, so the URL the respondent opened stays as-is.
+[[redirects]]
+  from = "/client/nps/:slug"
+  to = "/client/nps/index.html"
+  status = 200
+  force = true
+
 # Service and specialty pages moved from flat root-level URLs to nested
 # /services/ and /specialties/ paths. These preserve existing search
 # rankings, bookmarks, and inbound links to the old flat URLs.
@@ -1311,3 +1320,10 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Client survey pages are private: keep them out of search results even if
+# a link leaks (the page itself also carries meta noindex,nofollow).
+[[headers]]
+  for = "/client/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

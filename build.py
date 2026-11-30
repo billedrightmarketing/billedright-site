@@ -31,6 +31,7 @@ PAGE_OUTPUT_PATHS/page metadata/blog post list as everything else. See that
 function's own comment for what's included/excluded.
 """
 import html
+import os
 import re
 import shutil
 from datetime import datetime
@@ -807,6 +808,23 @@ def build():
             dirs_exist_ok=True,
         )
         print("  static/ -> dist/")
+
+        # The client NPS survey page (static/client/nps/index.html) needs the
+        # Marketing Pulse API base URL. It comes from the NPS_API_URL Netlify
+        # env var at build time; the fallback is the same public endpoint (no
+        # secret: the API takes no auth header), so builds without the var
+        # still produce a working page.
+        nps_page = DIST_DIR / "client" / "nps" / "index.html"
+        if nps_page.exists():
+            nps_api_url = os.environ.get(
+                "NPS_API_URL",
+                "https://lgldjheynkckqmpchnwv.supabase.co/functions/v1/nps-public",
+            ).strip().rstrip("/")
+            nps_page.write_text(
+                nps_page.read_text(encoding="utf-8").replace("{{NPS_API_URL}}", nps_api_url),
+                encoding="utf-8",
+            )
+            print("  client/nps/index.html: NPS_API_URL injected")
 
     # Copy signature/ (email signature assets, e.g. the 20 years GIF) so
     # they're reachable at /signature/... rather than nested under /assets/.
