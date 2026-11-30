@@ -90,6 +90,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .state { text-align: center; padding: 28px 8px; }
 .state p { margin: 0; font-size: 17px; color: var(--navy); }
 .state .sub { margin-top: 8px; font-size: 15px; color: var(--muted); }
+.intro, .state h2, .state .sub, label#practice-label { white-space: pre-line; }
 .state h2 { margin: 0 0 6px; font-size: 22px; color: var(--navy); }
 .hp { position: absolute !important; left: -10000px !important; top: auto; width: 1px; height: 1px; overflow: hidden; }
 [hidden] { display: none !important; }
@@ -111,12 +112,12 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
       <button type="button" class="btn secondary" id="retry">Try again</button>
     </div>
     <div class="state" id="state-thanks" hidden role="status">
-      <h2>Thank you. Your answer has been sent.</h2>
-      <p class="sub">We read every response.</p>
+      <h2 id="thanks-title">Thank you. Your answer has been sent.</h2>
+      <p class="sub" id="thanks-sub">We read every response.</p>
     </div>
 
     <div id="survey" hidden>
-      <p class="intro">Thank you for working with us. This takes about a minute, and your answer helps us improve.</p>
+      <p class="intro" id="intro">Thank you for working with us. This takes about a minute, and your answer helps us improve.</p>
       <form id="form" novalidate>
         <div class="error" id="form-error" role="alert" hidden></div>
 
@@ -125,7 +126,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
           <input type="text" id="name" name="name" required minlength="2" maxlength="120" autocomplete="name">
         </div>
         <div class="field">
-          <label for="practice">Your practice name</label>
+          <label for="practice" id="practice-label">Your practice name</label>
           <input type="text" id="practice" name="practice" required minlength="2" maxlength="160" autocomplete="organization">
         </div>
         <div class="field">
@@ -197,6 +198,23 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
     }
   });
 
+  // ---- Editable wording from the API (plain text: textContent only, line
+  // breaks kept via white-space: pre-line). Falls back to the hard-coded
+  // text when `wording` or an individual field is missing or empty. The
+  // score question and the follow-up labels are fixed and never editable.
+  function applyWording(w) {
+    w = (w && typeof w === 'object') ? w : {};
+    function text(v) { return (typeof v === 'string' && v.trim()) ? v : ''; }
+    if (text(w.intro)) $('intro').textContent = w.intro;
+    if (text(w.organizationLabel)) $('practice-label').textContent = w.organizationLabel;
+    if (text(w.thankYou)) {
+      // The editable text replaces the whole thank-you state, including
+      // the default second line, so it is not repeated.
+      $('thanks-title').textContent = w.thankYou;
+      $('thanks-sub').hidden = true;
+    }
+  }
+
   // ---- Load the quarter
   function load() {
     show('loading');
@@ -213,6 +231,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
       })
       .then(function (q) {
         if (!q) return;
+        applyWording(q.wording);
         if (q.label) { $('quarter').textContent = q.label; $('quarter').hidden = false; }
         show(q.status === 'closed' ? 'closed' : 'survey');
       })
