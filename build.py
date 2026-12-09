@@ -122,6 +122,11 @@ PAGE_OUTPUT_PATHS = {
     # Year-end campaign page + planning tools (/year-end): same treatment as
     # /holidays (sitemap yes, nav no, llms.txt/okf no).
     "year-end": "year-end/index.html",
+    # CLIENT versions of the two campaign pages: noindex + nofollow, NOT in
+    # sitemap.xml, NOT in the nav, excluded from llms.txt / okf/. Reached only
+    # from client emails.
+    "client-holidays": "client-holidays/index.html",
+    "client-year-end": "client-year-end/index.html",
     "locations": "locations/index.html",
     "careers-us": "careers-us/index.html",
     "careers-india": "careers-india/index.html",
@@ -551,7 +556,7 @@ def extract_page_meta(html_text: str) -> dict:
 
 
 def ai_file_excluded(slug: str) -> bool:
-    if slug in LEGAL_SLUGS or slug in ("404", "welcome-cbs", "holidays", "year-end"):
+    if slug in LEGAL_SLUGS or slug in ("404", "welcome-cbs", "holidays", "year-end", "client-holidays", "client-year-end"):
         return True
     if slug.startswith("thank-you/"):
         return True

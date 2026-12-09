@@ -276,6 +276,9 @@ function buildLeadPayload(fields, contact) {
   if (fields.priority_2027) {
     descriptionParts.push(`2027 Priority: ${clip(fields.priority_2027)}`);
   }
+  if (fields.help_topic) {
+    descriptionParts.push(`Help Topic: ${clip(fields.help_topic)}`);
+  }
   if (fields.organization_type) {
     descriptionParts.push(`Organization Type: ${clip(fields.organization_type)}`);
   }
