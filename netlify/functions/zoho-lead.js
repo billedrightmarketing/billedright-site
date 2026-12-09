@@ -273,6 +273,9 @@ function buildLeadPayload(fields, contact) {
     .filter((k) => fields[k])
     .map((k) => `${k}=${clip(fields[k])}`);
   if (utmParts.length) descriptionParts.push(`UTM: ${utmParts.join(", ")}`);
+  if (fields.priority_2027) {
+    descriptionParts.push(`2027 Priority: ${clip(fields.priority_2027)}`);
+  }
   if (fields.organization_type) {
     descriptionParts.push(`Organization Type: ${clip(fields.organization_type)}`);
   }

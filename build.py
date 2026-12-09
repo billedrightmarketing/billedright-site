@@ -119,6 +119,9 @@ PAGE_OUTPUT_PATHS = {
     # NOT in the main navigation and excluded from llms.txt / okf/ (see
     # ai_file_excluded) since it is a time-limited campaign page.
     "holidays": "holidays/index.html",
+    # Year-end campaign page + planning tools (/year-end): same treatment as
+    # /holidays (sitemap yes, nav no, llms.txt/okf no).
+    "year-end": "year-end/index.html",
     "locations": "locations/index.html",
     "careers-us": "careers-us/index.html",
     "careers-india": "careers-india/index.html",
@@ -548,7 +551,7 @@ def extract_page_meta(html_text: str) -> dict:
 
 
 def ai_file_excluded(slug: str) -> bool:
-    if slug in LEGAL_SLUGS or slug in ("404", "welcome-cbs", "holidays"):
+    if slug in LEGAL_SLUGS or slug in ("404", "welcome-cbs", "holidays", "year-end"):
         return True
     if slug.startswith("thank-you/"):
         return True
