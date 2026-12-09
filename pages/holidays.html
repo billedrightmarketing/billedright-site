@@ -31,23 +31,23 @@ window.brLoadGTM = function() {
 <!-- ═══════════════════════════════════════════
   SEO META
   ═══════════════════════════════════════════ -->
-<title>Season's Thanks | Billed Right</title>
-<meta name="description" content="Season's thanks from the people behind the claims. Holiday coverage, a five-item checklist before the break, and two short videos from Billed Right.">
+<title>Happy Holidays | Billed Right</title>
+<meta name="description" content="Happy holidays from the people behind the claims. A holiday song every billing office knows and a five-item checklist before the break.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://billedright.com/holidays/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Season's Thanks | Billed Right">
-<meta property="og:description" content="Season's thanks from the people behind the claims. Holiday coverage, a five-item checklist before the break, and two short videos from Billed Right.">
+<meta property="og:title" content="Happy Holidays | Billed Right">
+<meta property="og:description" content="Happy holidays from the people behind the claims. A holiday song every billing office knows and a five-item checklist before the break.">
 <meta property="og:url" content="https://billedright.com/holidays/">
 <meta property="og:site_name" content="Billed Right">
 <meta property="og:image" content="https://billedright.com/og-image.jpg">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Season's Thanks | Billed Right">
-<meta name="twitter:description" content="Season's thanks from the people behind the claims. Holiday coverage, a five-item checklist before the break, and two short videos from Billed Right.">
+<meta name="twitter:title" content="Happy Holidays | Billed Right">
+<meta name="twitter:description" content="Happy holidays from the people behind the claims. A holiday song every billing office knows and a five-item checklist before the break.">
 <meta name="twitter:image" content="https://billedright.com/og-image.jpg">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:width" content="1200">
@@ -1534,7 +1534,7 @@ html { scroll-behavior: smooth; }
 .br-hol-captions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
 .br-hol-caption { text-align: center; font-size: 13.5px; font-weight: 600; color: rgba(255,255,255,.85); line-height: 1.4; }
 
-.br-hol-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.br-hol-single { max-width: 760px; margin: 0 auto; }
 .br-hol-embed {
   position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
   border-radius: var(--r-lg); box-shadow: var(--sh-md);
@@ -1559,24 +1559,14 @@ html { scroll-behavior: smooth; }
 .br-hol-vcard h3 { font-size: 20px; font-weight: 800; color: var(--navy); margin: 18px 0 6px; line-height: 1.3; }
 .br-hol-vcard p { font-size: 14.5px; color: var(--text-muted); line-height: 1.65; }
 
-.br-hol-sched {
-  list-style: none; background: var(--white); border: 1px solid var(--border);
-  border-radius: var(--r-xl); box-shadow: var(--sh-sm); overflow: hidden;
-}
-.br-hol-sched li {
-  display: grid; grid-template-columns: 170px 96px 1fr; gap: 18px; align-items: center;
-  padding: 18px 26px; border-bottom: 1px solid var(--border);
-}
-.br-hol-sched li:last-child { border-bottom: 0; }
-.br-hol-sdate { font-weight: 800; color: var(--navy); font-size: 16px; }
-.br-hol-pill {
-  display: inline-block; text-align: center; font-size: 11px; font-weight: 800;
-  letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border-radius: 30px;
-  background: rgba(16,185,129,.1); color: #0b7a56;
-}
-.br-hol-pill.closed { background: var(--brand-pale2); color: var(--brand-dark); }
-.br-hol-pill.note { background: rgba(49,66,94,.08); color: var(--navy); }
-.br-hol-stext { font-size: 15px; color: var(--text-mid); line-height: 1.6; }
+.br-hol-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.br-hol-points .br-card { padding: 30px 26px; }
+.br-hol-icon { width: 52px; height: 52px; border-radius: 50%; background: var(--brand-pale); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+.br-hol-icon svg { width: 26px; height: 26px; stroke: var(--brand); stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.br-hol-points h3 { font-size: 19px; font-weight: 800; color: var(--navy); margin-bottom: 8px; line-height: 1.3; }
+.br-hol-points p { font-size: 15px; color: var(--text-mid); line-height: 1.65; }
+.br-hol-cta { text-align: center; margin-top: 36px; }
+.br-hol-cta a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
 
 .br-hol-check { background: var(--white); border: 1px solid var(--border); border-radius: var(--r-xl); box-shadow: var(--sh-sm); padding: 28px; }
 .br-hol-prog-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
@@ -1622,9 +1612,7 @@ html { scroll-behavior: smooth; }
   .br-hol-dates { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
-  .br-hol-grid2 { grid-template-columns: 1fr; }
-  .br-hol-sched li { grid-template-columns: 1fr; gap: 8px; padding: 18px 20px; }
-  .br-hol-sched li .br-hol-pill { justify-self: start; }
+  .br-hol-points { grid-template-columns: 1fr; }
   .br-hol-check { padding: 20px 16px; }
   .br-hol-hero { padding: 84px 0 56px; }
 }
@@ -1644,22 +1632,11 @@ html { scroll-behavior: smooth; }
    HOLIDAY PAGE CONFIG: edit these constants, no other code needs to change.
    ═══════════════════════════════════════════════════════════════ */
 
-/* Paste YouTube video IDs here (the part after v= in the URL, e.g. 'dQw4w9WgXcQ').
+/* Paste the YouTube video ID here (the part after v= in the URL, e.g. 'dQw4w9WgXcQ').
    An empty string shows the "Video coming soon" placeholder. */
 const VIDEO_IDS = {
-  thankYou: '',   /* "Thank you, from the people behind the claims" */
   claimsmas: ''   /* "The 12 Days of Claims-mas" */
 };
-
-/* Holiday coverage schedule. type: 'open' | 'closed' | 'note'.
-   Confirm dates with operations before launch. */
-const COVERAGE_SCHEDULE = [
-  { dates: 'Dec 21 to 24', type: 'open',   text: 'US and India teams working. Claims and payment posting as normal.' },
-  { dates: 'Dec 25',       type: 'closed', text: 'Closed for Christmas, US and India.' },
-  { dates: 'Dec 28 to 31', type: 'open',   text: 'US and India teams working. Year-end A/R and denial follow-up.' },
-  { dates: 'Jan 1',        type: 'closed', text: "Closed for New Year's Day." },
-  { dates: 'Jan 4',        type: 'note',   text: '2027 fee schedules and codes in use for new claims.' }
-];
 
 const HOLIDAY_CAMPAIGN = 'holiday-2026';
 const CHECKLIST_STORAGE_KEY = 'br-hol-check';
@@ -1669,7 +1646,7 @@ const CHECKLIST_STORAGE_KEY = 'br-hol-check';
 
 {{NAV}}
 
-<main id="brpage-holidays" class="br-page active" aria-label="Season's thanks">
+<main id="brpage-holidays" class="br-page active" aria-label="Happy holidays">
 
   <!-- 1. HERO -->
   <section class="br-hero br-hol-hero" aria-labelledby="hol-h1">
@@ -1678,11 +1655,11 @@ const CHECKLIST_STORAGE_KEY = 'br-hol-check';
     <div class="br-wrap">
       <div class="br-hero-inner">
         <div>
-          <span class="br-hero-badge"><span class="br-badge-dot"></span>Season's Thanks</span>
-          <h1 id="hol-h1">Season's thanks, from the people behind the claims.</h1>
-          <p class="br-hero-sub">Most healthcare organizations never meet the coders, billers and A/R specialists who work their claims every day. This year, our teams in the US and India wanted to say thank you anyway.</p>
+          <span class="br-hero-badge"><span class="br-badge-dot"></span>Happy Holidays</span>
+          <h1 id="hol-h1">Happy holidays from the people behind the claims.</h1>
+          <p class="br-hero-sub">Coders, billers and A/R specialists in the US and India, keeping claims moving for healthcare organizations through the holidays. Here's a little holiday humor, and a short list of what's worth finishing before the break.</p>
           <div class="br-flex-wrap">
-            <a href="#videos" class="br-btn br-btn-red br-btn-lg">Watch the thank-you
+            <a href="#videos" class="br-btn br-btn-red br-btn-lg">Watch the 12 Days of Claims-mas
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a href="#checklist" class="br-btn br-btn-outline br-btn-lg">Before you log off</a>
           </div>
@@ -1698,23 +1675,15 @@ const CHECKLIST_STORAGE_KEY = 'br-hol-check';
     </div>
   </section>
 
-  <!-- 2. VIDEOS -->
+  <!-- 2. VIDEO -->
   <section class="br-section br-bg-white" id="videos" aria-labelledby="videos-h2">
     <div class="br-wrap">
       <div class="br-section-head center br-reveal">
-        <span class="br-eyebrow">From Our Teams</span>
-        <h2 id="videos-h2">Two short videos for the season</h2>
-        <p>One to say thank you. One for anyone who has ever worked in a billing office in December.</p>
+        <span class="br-eyebrow">Holiday Humor</span>
+        <h2 id="videos-h2">A holiday song every billing office knows</h2>
       </div>
-      <div class="br-hol-grid2">
+      <div class="br-hol-single">
         <div class="br-hol-vcard br-reveal">
-          <div class="br-hol-embed" data-video-key="thankYou" data-title="Thank you, from the people behind the claims">
-            <div class="br-hol-embed-ph"><strong>Thank you, from the people behind the claims</strong><span>Video coming soon</span></div>
-          </div>
-          <h3>Thank you, from the people behind the claims</h3>
-          <p>30 seconds from our teams in the US and India.</p>
-        </div>
-        <div class="br-hol-vcard br-reveal br-reveal-d1">
           <div class="br-hol-embed" data-video-key="claimsmas" data-title="The 12 Days of Claims-mas">
             <div class="br-hol-embed-ph"><strong>The 12 Days of Claims-mas</strong><span>Video coming soon</span></div>
           </div>
@@ -1726,16 +1695,23 @@ const CHECKLIST_STORAGE_KEY = 'br-hol-check';
   </section>
 
   <!-- 3. HOLIDAY COVERAGE -->
+  <!-- Confirm these coverage claims with operations before launch. -->
   <section class="br-section br-bg-light" id="coverage" aria-labelledby="coverage-h2">
-    <div class="br-wrap-sm">
-      <div class="br-section-head br-reveal">
+    <div class="br-wrap">
+      <div class="br-section-head center br-reveal">
         <span class="br-eyebrow">Holiday Coverage</span>
-        <h2 id="coverage-h2">How we're covering the holidays</h2>
-        <p>Payers keep processing through the holidays, so our teams do too. Claims, payment posting and denial follow-up continue on every working day below.</p>
+        <h2 id="coverage-h2">Who's covering your revenue cycle over the holidays?</h2>
+        <p>Payers keep processing between Christmas and New Year's, and timely filing and appeal deadlines keep running. Many healthcare organizations run a skeleton crew that week, and the gaps show up in January's A/R.</p>
       </div>
-      <!-- Confirm dates with operations before launch. The list below is rendered from COVERAGE_SCHEDULE at the top of this file. -->
-      <ul class="br-hol-sched br-reveal" id="hol-schedule" aria-label="Holiday coverage schedule"></ul>
-      <noscript><p class="br-hol-note">Please turn on JavaScript to see the schedule, or call us at 407-217-9281 for holiday coverage details.</p></noscript>
+      <div class="br-hol-points">
+        <div class="br-card br-reveal"><div class="br-hol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></div><h3>Two time zones</h3><p>Our US and India teams cover the work from 9:00 AM ET to 7:30 PM IST.</p></div>
+        <div class="br-card br-reveal br-reveal-d1"><div class="br-hol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Deadlines first</h3><p>Claims near their filing limit and denials near their appeal window get worked before anything else.</p></div>
+        <div class="br-card br-reveal br-reveal-d2"><div class="br-hol-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h3>No January pile-up</h3><p>Payment posting and denial follow-up keep moving through the break.</p></div>
+      </div>
+      <div class="br-hol-cta br-reveal">
+        <a href="#talk" class="br-btn br-btn-red br-btn-lg">Let's Connect
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
     </div>
   </section>
 
@@ -1862,18 +1838,6 @@ const CHECKLIST_STORAGE_KEY = 'br-hol-check';
       slot.replaceChildren(f);
     });
     slot.replaceChildren(btn);
-  });
-
-  /* ── Coverage schedule, rendered from COVERAGE_SCHEDULE ── */
-  var sched = document.getElementById('hol-schedule');
-  var PILL = { open: 'Open', closed: 'Closed', note: 'Update' };
-  COVERAGE_SCHEDULE.forEach(function (row) {
-    var li = document.createElement('li');
-    var d = document.createElement('span'); d.className = 'br-hol-sdate'; d.textContent = row.dates;
-    var p = document.createElement('span'); p.className = 'br-hol-pill ' + row.type; p.textContent = PILL[row.type] || '';
-    var t = document.createElement('span'); t.className = 'br-hol-stext'; t.textContent = row.text;
-    li.appendChild(d); li.appendChild(p); li.appendChild(t);
-    sched.appendChild(li);
   });
 
   /* ── Checklist: progress + localStorage (this browser only) ── */

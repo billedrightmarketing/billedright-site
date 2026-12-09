@@ -3,7 +3,7 @@
 ## Page
 - Current URL: none (new)
 - Proposed URL: `/year-end/` (source `pages/year-end.html`, registered in `build.py` as `year-end`)
-- Primary audience: healthcare organization finance, billing and revenue cycle leaders
+- Primary audience: PROSPECTS (healthcare organization finance, billing and revenue cycle leaders who are not clients yet)
 - Primary conversion goal: "Schedule a Conversation" form submission (campaign value `year-end-2026`); secondary: tool use
 - Approved H1: Close 2026 clean. Open 2027 ready.
 - Title tag: Year-End Planning Tools | Billed Right
@@ -20,6 +20,7 @@
   2. 2027 Medicare Rate Impact Estimator.
   3. January Deductible Estimator.
   4. Year-End Close Checklist (15 steps, localStorage key `br-eoy-check`, Copy / Print / Clear).
+- "Thinking about a new billing partner for 2027?" section (id `partner`, between Four Changes and Videos): four numbered steps using the site's existing `br-impl-timeline` component, a Schedule a Conversation button to `#talk`, and an optional guarantee line behind `SHOW_GUARANTEE_LINE` (OFF). Code comment: confirm onboarding steps with sales before launch.
 - Four Changes cards, two video slots (`VIDEO_IDS`), lead form with hidden `campaign`, `utm_*` fields.
 - Config constants at the top of the page file (video IDs, campaign, countdown target, rate and deductible figures).
 - `zoho-lead.js` writes `priority_2027` into the Zoho Description (in addition to campaign / UTM from the /holidays work).

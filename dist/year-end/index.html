@@ -1658,6 +1658,14 @@ main section[id] { scroll-margin-top: 72px; }
 .br-eoy-embed-play:focus-visible, .br-eoy-form button:focus-visible, .br-eoy-step:focus-within { outline: 3px solid var(--brand); outline-offset: 2px; }
 .br-eoy-step:focus-within { outline-offset: 1px; }
 
+.br-eoy-guarantee { text-align: center; font-size: 15px; font-weight: 700; color: var(--navy); margin-top: 30px; }
+.br-eoy-guarantee[hidden] { display: none; }
+.br-eoy-cta { text-align: center; margin-top: 36px; }
+.br-eoy-cta a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+/* The site's 5-step implementation timeline, used here with 4 steps (desktop only; mobile keeps the shared stacked layout) */
+@media (min-width: 769px) { .br-eoy-timeline4 { grid-template-columns: repeat(4, 1fr); } }
+.br-eoy-timeline4 .br-impl-step p { font-size: 13.5px; }
+
 @media (max-width: 1100px) {
   .br-eoy-hero .br-hero-inner { grid-template-columns: 1fr; gap: 36px; }
   .br-eoy-cards { grid-template-columns: repeat(2, 1fr); }
@@ -1721,6 +1729,11 @@ const VIDEO_IDS = {
 const YEAR_END_CAMPAIGN = 'year-end-2026';
 const COUNTDOWN_TARGET = { year: 2027, month: 1, day: 1 };   /* month is 1 to 12 */
 const CHECKLIST_STORAGE_KEY = 'br-eoy-check';
+
+/* Optional line under the "new billing partner" steps. OFF by default.
+   Confirm current guarantee terms before turning on. */
+const SHOW_GUARANTEE_LINE = false;
+const GUARANTEE_LINE_TEXT = 'Backed by our 120-Day Money-Back Guarantee.';
 
 /* Planning figures (confirm before launch; see docs/claims-register.md) */
 const RATE_CUT_NON_QP_PCT = 2.31;   /* 2027 PFS conversion factor change, most clinicians */
@@ -2496,8 +2509,31 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
   </section>
 
+  <!-- 3b. NEW BILLING PARTNER -->
+  <!-- Confirm onboarding steps with sales before launch. -->
+  <section class="br-section br-bg-light" id="partner" aria-labelledby="partner-h2">
+    <div class="br-wrap">
+      <div class="br-section-head center br-reveal">
+        <span class="br-eyebrow">Getting Started</span>
+        <h2 id="partner-h2">Thinking about a new billing partner for 2027?</h2>
+        <p>January is a natural time to change how your revenue cycle runs: new rates, new codes and a fresh year of A/R. Here's what getting started with Billed Right looks like.</p>
+      </div>
+      <div class="br-impl-timeline br-eoy-timeline4 br-reveal">
+        <div class="br-impl-step"><div class="br-impl-num">1</div><h4>A conversation</h4><p>We learn how your revenue cycle runs today and where it's getting stuck.</p></div>
+        <div class="br-impl-step"><div class="br-impl-num">2</div><h4>A look at your numbers</h4><p>We review the reports you already have: A/R aging, denial trends and collections.</p></div>
+        <div class="br-impl-step"><div class="br-impl-num">3</div><h4>A transition plan</h4><p>Dates, owners and what moves when, so nothing falls through the gap.</p></div>
+        <div class="br-impl-step"><div class="br-impl-num">4</div><h4>Go-live</h4><p>Our coders, billers and A/R specialists take over the day-to-day, with reporting you can see.</p></div>
+      </div>
+      <p class="br-eoy-guarantee" id="partner-guarantee" hidden></p>
+      <div class="br-eoy-cta br-reveal">
+        <a href="#talk" class="br-btn br-btn-red br-btn-lg">Schedule a Conversation
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
   <!-- 4. VIDEOS -->
-  <section class="br-section br-bg-light" id="videos" aria-labelledby="videos-h2">
+  <section class="br-section br-bg-white" id="videos" aria-labelledby="videos-h2">
     <div class="br-wrap">
       <div class="br-section-head center br-reveal">
         <span class="br-eyebrow">Videos</span>
@@ -2523,7 +2559,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </section>
 
   <!-- 5. CONTACT FORM -->
-  <section class="br-section br-bg-white" id="talk" aria-labelledby="talk-h2">
+  <section class="br-section br-bg-light" id="talk" aria-labelledby="talk-h2">
     <div class="br-wrap"><div class="br-contact-grid">
       <div class="br-reveal">
         <span class="br-eyebrow">Get in Touch</span>
@@ -2561,7 +2597,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </section>
 
   <!-- 6. DISCLAIMER -->
-  <section class="br-section-tight br-bg-light">
+  <section class="br-section-tight br-bg-white">
     <div class="br-wrap"><p class="br-eoy-disclaimer">These tools give estimates for planning. They are not legal, financial or coding advice. Nothing entered is stored or sent.</p></div>
   </section>
 </main>
@@ -2985,6 +3021,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     slot.replaceChildren(btn);
   });
+
+  /* ── Optional guarantee line (feature flag in the config block) ── */
+  if (typeof SHOW_GUARANTEE_LINE !== 'undefined' && SHOW_GUARANTEE_LINE) {
+    var gl = $('partner-guarantee');
+    gl.textContent = GUARANTEE_LINE_TEXT;
+    gl.hidden = false;
+  }
 
   /* ── Form: UTM capture + shared lead handler ── */
   var form = $('eoy-form');
