@@ -263,6 +263,19 @@ function buildLeadPayload(fields, contact) {
   if (fields.form_source) {
     descriptionParts.push(`Source Page: ${fields.form_source}`);
   }
+  // Campaign landing pages (e.g. /holidays) send a hidden "campaign" value,
+  // the four utm_* values from the page URL, and an organization_type
+  // select. Zoho has no dedicated fields for them, so they go into
+  // Description. Any form that doesn't send them is unaffected.
+  const clip = (v) => String(v).slice(0, 200);
+  if (fields.campaign) descriptionParts.push(`Campaign: ${clip(fields.campaign)}`);
+  const utmParts = ["utm_source", "utm_medium", "utm_campaign", "utm_content"]
+    .filter((k) => fields[k])
+    .map((k) => `${k}=${clip(fields[k])}`);
+  if (utmParts.length) descriptionParts.push(`UTM: ${utmParts.join(", ")}`);
+  if (fields.organization_type) {
+    descriptionParts.push(`Organization Type: ${clip(fields.organization_type)}`);
+  }
   if (descriptionParts.length) {
     lead.Description = descriptionParts.join("\n");
   }

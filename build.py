@@ -115,6 +115,10 @@ PAGE_OUTPUT_PATHS = {
     # (billingmyservices.com) domain — not linked from nav and deliberately
     # excluded from sitemap.xml (see the page's own noindex meta tags).
     "welcome-cbs": "welcome-cbs/index.html",
+    # Seasonal campaign landing page (/holidays). Listed in sitemap.xml but
+    # NOT in the main navigation and excluded from llms.txt / okf/ (see
+    # ai_file_excluded) since it is a time-limited campaign page.
+    "holidays": "holidays/index.html",
     "locations": "locations/index.html",
     "careers-us": "careers-us/index.html",
     "careers-india": "careers-india/index.html",
@@ -544,7 +548,7 @@ def extract_page_meta(html_text: str) -> dict:
 
 
 def ai_file_excluded(slug: str) -> bool:
-    if slug in LEGAL_SLUGS or slug in ("404", "welcome-cbs"):
+    if slug in LEGAL_SLUGS or slug in ("404", "welcome-cbs", "holidays"):
         return True
     if slug.startswith("thank-you/"):
         return True
