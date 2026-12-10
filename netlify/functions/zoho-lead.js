@@ -124,6 +124,7 @@ async function getAccessToken({ clientId, clientSecret, refreshToken, dc }) {
 //   "Family Practice" -> Zoho only has "Family Medicine" (different string)
 //   "Multispecialty"  -> Zoho only has "Multi-specialty" (hyphenated)
 //   "Vascular Surgery" -> no matching or close Zoho option exists at all
+//   "Urology"          -> no Zoho option yet (added to the site dropdown Dec 2026)
 const SPECIALTY_MAP = {
   "Allergy": "Allergy",
   "Behavioral Health": "Behavioral Health",
@@ -144,6 +145,7 @@ const SPECIALTY_MAP = {
   "Pulmonary": "Pulmonary",
   "Rheumatology": "Rheumatology",
   "Urgent Care": "Urgent Care",
+  "Urology": "Other", // no matching Zoho option yet; change to "Urology" once the value is added in Zoho
   "Vascular Surgery": "Other", // no matching Zoho option — see comment above
 };
 
