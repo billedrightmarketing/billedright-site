@@ -335,6 +335,11 @@
   status = 301
   force = true
 [[redirects]]
+  from = "/private-equity/"
+  to = "/who-we-serve/private-equity/"
+  status = 301
+  force = true
+[[redirects]]
   from = "/revenue-cycle-management-company/"
   to = "/about/"
   status = 301

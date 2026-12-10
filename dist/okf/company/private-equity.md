@@ -2,7 +2,7 @@
 type: WebPage
 title: "Private Equity RCM Partner for Platforms | Billed Right"
 description: "Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms."
-resource: https://billedright.com/private-equity/
+resource: https://billedright.com/who-we-serve/private-equity/
 tags: [company]
 ---
 
@@ -20,4 +20,4 @@ Revenue cycle diligence, post-acquisition integration and portfolio-level report
 - Technology With an Operating Purpose
 - Standardize the Operating Model Even When the Portfolio Has Multiple Systems
 
-[View live page](https://billedright.com/private-equity/)
+[View live page](https://billedright.com/who-we-serve/private-equity/)

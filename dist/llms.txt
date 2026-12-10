@@ -24,7 +24,7 @@
 - [Medical Billing for Physician Groups | Billed Right](https://billedright.com/who-we-serve/): Billing and RCM built for independent practices, multi-specialty physician groups, PE-backed platforms and the CPAs who advise them.
 - [Payer Enrollment Backlog Revenue Impact Calculator | Billed Right](https://billedright.com/resources/payer-enrollment-backlog-calculator/): See how much revenue is currently frozen while your providers wait to be credentialed, based on your own numbers. No email required.
 - [Prior Authorization Burden Calculator | Billed Right](https://billedright.com/resources/prior-authorization-burden-calculator/): See the real annual staff cost of your prior authorization workload, based on your own volume and hourly cost. No email required.
-- [Private Equity RCM Partner for Platforms | Billed Right](https://billedright.com/private-equity/): Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms.
+- [Private Equity RCM Partner for Platforms | Billed Right](https://billedright.com/who-we-serve/private-equity/): Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms.
 - [RCM Health Check Quiz | Billed Right](https://billedright.com/resources/rcm-health-check-quiz/): A quick self-check of your revenue cycle visibility and process habits, with directional flags — not a numeric score. No email required.
 - [Why Outsource Medical Billing to Billed Right](https://billedright.com/why-billed-right/): Comparing medical billing outsourcing companies? See how Billed Right cuts denials, speeds payment and reports results you can verify.
 

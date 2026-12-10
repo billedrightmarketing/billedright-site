@@ -34,13 +34,13 @@ window.brLoadGTM = function() {
 <title>Private Equity RCM Partner for Platforms | Billed Right</title>
 <meta name="description" content="Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://billedright.com/private-equity/">
+<link rel="canonical" href="https://billedright.com/who-we-serve/private-equity/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Private Equity RCM Partner for Platforms | Billed Right">
 <meta property="og:description" content="Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms.">
-<meta property="og:url" content="https://billedright.com/private-equity/">
+<meta property="og:url" content="https://billedright.com/who-we-serve/private-equity/">
 <meta property="og:site_name" content="Billed Right">
 <meta property="og:image" content="https://billedright.com/og-image.jpg">
 
@@ -77,8 +77,8 @@ window.brLoadGTM = function() {
     },
     {
       "@type": "WebPage",
-      "@id": "https://billedright.com/private-equity/",
-      "url": "https://billedright.com/private-equity/",
+      "@id": "https://billedright.com/who-we-serve/private-equity/",
+      "url": "https://billedright.com/who-we-serve/private-equity/",
       "name": "Revenue Cycle Operating Partner for Healthcare Private Equity",
       "description": "Billed Right helps healthcare PE firms and portfolio companies assess, standardize, integrate and scale revenue-cycle operations across multi-site and multi-provider organizations.",
       "isPartOf": {"@id": "https://billedright.com/#website"}
@@ -110,7 +110,7 @@ window.brLoadGTM = function() {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type":"ListItem","position":1,"name":"Home","item":"https://billedright.com/"},
-        {"@type":"ListItem","position":2,"name":"Private Equity","item":"https://billedright.com/private-equity/"}
+        {"@type":"ListItem","position":2,"name":"Private Equity","item":"https://billedright.com/who-we-serve/private-equity/"}
       ]
     }
   ]
@@ -1670,7 +1670,586 @@ html, body { margin: 0; padding: 0; overflow-x: hidden; }
      JS-enabled visitors is gated in templates/nav-template.html. -->
 <div class="br-reset">
 
-{{NAV}}
+<!-- Deferred: only exists site-wide to catch a Netlify Identity
+     invite/recovery link (#invite_token=...) that a content editor
+     might land on from any page, not just /admin/. defer keeps it off
+     the critical rendering path since it's irrelevant to almost every
+     visitor. -->
+<script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<nav class="br-nav" role="navigation" aria-label="Main navigation">
+  <div class="br-nav-inner">
+    <!-- Logo -->
+    <a href="/" class="br-logo" aria-label="Billed Right Home">
+      <img src="/assets/images/billedright-logo.png" alt="Billed Right — Where We Bill Right" width="246" height="72" fetchpriority="high" style="display:block;height:36px;width:auto;max-width:180px">
+    </a>
+
+    <!-- Nav links -->
+    <div class="br-nav-links" role="list">
+
+      <!-- Home -->
+      <div class="br-nav-item" id="mega-item-home">
+        <a href="/" class="br-has-mega" aria-haspopup="true" aria-expanded="false" id="mega-btn-home" data-brpage="home">Home</a>
+        <div class="br-mega" id="br-mega-home" role="region" aria-label="Home menu">
+          <div class="br-mega-inner cols-2">
+            <div style="max-width:240px">
+              <ul class="br-mega-links">
+                <li><a href="/why-billed-right/">Why Billed Right</a></li>
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/faq/">FAQ</a></li>
+                <li><a href="/testimonials/">Testimonials</a></li>
+              </ul>
+            </div>
+            <div>
+              <span class="br-mega-col-head">Company</span>
+              <ul class="br-mega-links">
+                <li><a href="/leadership/">Leadership</a></li>
+                <li><a href="/careers-us/">Careers US</a></li>
+                <li><a href="/careers-india/">Careers India</a></li>
+                <li><a href="/awards/">Awards</a></li>
+                <li><a href="/recognition/">Recognition</a></li>
+                <li><a href="/locations/">Locations</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Who We Serve -->
+      <div class="br-nav-item" id="mega-item-serve">
+        <a href="/who-we-serve/" class="br-has-mega" aria-haspopup="true" aria-expanded="false" id="mega-btn-serve">Who We Serve</a>
+        <div class="br-mega" id="br-mega-serve" role="region" aria-label="Who We Serve menu">
+          <div class="br-mega-inner cols-3" style="grid-template-columns:0.85fr 1.25fr 0.85fr 0.75fr">
+            <div>
+              <a href="/who-we-serve/" class="br-mega-col-head" style="text-decoration:none">Who We Help</a>
+              <div class="br-mega-audience">
+                <a href="/who-we-serve/cpas-healthcare-financial-advisors/" class="br-mega-aud-card">
+                  <div class="br-mega-aud-icon"><svg viewBox="0 0 24 24"><path d="M9 7H6a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-3"/><path d="M9 15h3l8.5-8.5a1.5 1.5 0 00-3-3L9 12v3z"/></svg></div>
+                  <div><div class="br-mega-aud-label">CPAs</div><div class="br-mega-aud-sub">Billing compliance & revenue support</div></div>
+                </a>
+                <a href="/services/" class="br-mega-aud-card">
+                  <div class="br-mega-aud-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+                  <div><div class="br-mega-aud-label">Private Practices</div><div class="br-mega-aud-sub">Full-service RCM & billing</div></div>
+                </a>
+                <a href="/who-we-serve/private-equity/" class="br-mega-aud-card">
+                  <div class="br-mega-aud-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+                  <div><div class="br-mega-aud-label">Private Equity</div><div class="br-mega-aud-sub">Portfolio-level RCM oversight</div></div>
+                </a>
+              </div>
+            </div>
+            <div>
+              <span class="br-mega-col-head">Revenue Cycle Management</span>
+              <ul class="br-mega-links">
+                <li><a href="/services/insurance-eligibility/" >Insurance Eligibility</a></li>
+                <li><a href="/services/charge-posting/" >Charge Posting</a></li>
+                <li><a href="/services/documentation-review/" >Documentation Review</a></li>
+                <li><a href="/services/claim-submission/" >Claim Submission</a></li>
+                <li><a href="/services/denial-management/" >Denial Management</a></li>
+                <li><a href="/services/payment-posting/" >Payment Posting</a></li>
+                <li><a href="/services/patient-ar-collections/" >Patient AR Collections</a></li>
+                <li><a href="/services/ar-follow-up/" >Account Receivables Follow-up</a></li>
+                <li><a href="/services/reporting/" >Reporting</a></li>
+                <li><a href="/services/account-management/" >Account Management</a></li>
+              </ul>
+            </div>
+            <div>
+              <span class="br-mega-col-head">Support Services</span>
+              <ul class="br-mega-links">
+                <li><a href="/services/credentialing/" >Credentialing</a></li>
+                <li><a href="/services/authorizations/" >Authorizations</a></li>
+                <li><a href="/services/medical-coding/" >Medical Coding</a></li>
+                <li><a href="/services/documentation-management/" >Documentation Management</a></li>
+                <li><a href="/services/contract-renegotiation/" >Contract Renegotiation</a></li>
+              </ul>
+            </div>
+            <div>
+              <span class="br-mega-col-head">Getting Started</span>
+              <ul class="br-mega-links">
+                <li><a href="/services/ar-rescue/" >AR Rescue</a></li>
+                <li><a href="/services/financial-assessment/" >Financial Assessment</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Credentialing -->
+      <a href="/services/credentialing/" class="br-nav-direct" data-brpage="credentialing">Credentialing</a>
+
+      <!-- Specialties -->
+      <div class="br-nav-item" id="mega-item-spec">
+        <span class="br-has-mega" role="button" aria-haspopup="true" aria-expanded="false" id="mega-btn-spec">Specialties</span>
+        <div class="br-mega" id="br-mega-spec" role="region" aria-label="Specialties menu">
+          <div class="br-mega-inner cols-2">
+            <div>
+              <span class="br-mega-col-head">Medical Specialties</span>
+              <div class="br-mega-spec-grid">
+                <a href="/specialties/cardiology-rcm-services/" >Cardiology</a>
+                <a href="/specialties/primary-care-rcm-services/" >Primary Care</a>
+                <a href="/specialties/pain-management-rcm-services/" >Pain Management</a>
+                <a href="/specialties/behavioral-health-rcm-services/" >Behavioral Health</a>
+                <a href="/specialties/psychiatry-rcm-services/" >Psychiatry</a>
+                <a href="/specialties/rheumatology-rcm-services/" >Rheumatology</a>
+                <a href="/specialties/internal-medicine-rcm-services/" >Internal Medicine</a>
+                <a href="/specialties/allergy-rcm-services/" >Allergy</a>
+                <a href="/specialties/nephrology-rcm-services/" >Nephrology</a>
+                <a href="/specialties/urgent-care-rcm-services/" >Urgent Care</a>
+                <a href="/specialties/gastroenterology-rcm-services/" >Gastroenterology</a>
+                <a href="/specialties/vascular-surgery-rcm-services/" >Vascular Surgery</a>
+                <a href="/specialties/pulmonary-rcm-services/" >Pulmonary</a>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center">
+              <div style="background:linear-gradient(135deg,var(--navy),var(--navy-dark));border-radius:var(--r-xl);padding:28px;position:relative;overflow:hidden;width:100%">
+                <div style="position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(186,32,37,.2),transparent 65%)"></div>
+                <span class="br-eyebrow" style="color:var(--brand);position:relative">Specialty Billing</span>
+                <h4 style="font-size:16px;color:#fff;margin:8px 0 10px;position:relative">Specialty-trained billers for your exact claim type.</h4>
+                <p style="font-size:13px;color:rgba(255,255,255,.6);line-height:1.6;margin-bottom:18px;position:relative">Every specialty has unique coding rules, payer behavior, and denial patterns. We staff accordingly.</p>
+                <a href="/specialties/" class="br-btn br-btn-red br-btn-sm" style="position:relative">See all specialties <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resources -->
+      <div class="br-nav-item" id="mega-item-res">
+        <span class="br-has-mega" role="button" aria-haspopup="true" aria-expanded="false" id="mega-btn-res">Resources</span>
+        <div class="br-mega" id="br-mega-res" role="region" aria-label="Resources menu">
+          <div class="br-mega-inner cols-2r" style="grid-template-columns:1.3fr 1fr 0.8fr">
+            <div>
+              <span class="br-mega-col-head">Educational Resources</span>
+              <ul class="br-mega-links">
+                <li><a href="/blog/" >Blog</a></li>
+                <li><a href="/resources/" >RCM Health Check</a></li>
+                <li><a href="/resources/" >A/R Recovery Estimator Calculator</a></li>
+                <li><a href="/resources/" >Medical Billing Outsourcing Calculator</a></li>
+                <li><a href="/resources/" >How Much Revenue Are You Losing? — Calculator</a></li>
+                <li><a href="/resources/" >Claim Denial Impact Calculator</a></li>
+                <li><a href="/resources/" >Is AI the Cure for Claim Denials? (White Paper)</a></li>
+                <li><a href="/resources/" >Practice Profitability Scorecard</a></li>
+                <li><a href="/resources/" >Front Desk Workflow Audit</a></li>
+              </ul>
+            </div>
+            <div>
+              <span class="br-mega-col-head">Case Studies</span>
+              <ul class="br-mega-links">
+                <li><a href="/case-studies/" style="font-weight:700">All Case Studies</a></li>
+                <li><a href="/case-studies/primary-care/" >Primary Care Case Study</a></li>
+                <li><a href="/case-studies/cardiology/" >Cardiology Case Study</a></li>
+                <li><a href="/case-studies/allergy/" >Allergy Practice Case Study</a></li>
+                <li><a href="/case-studies/credentialing/" >Credentialing Case Study</a></li>
+              </ul>
+            </div>
+            <div>
+              <span class="br-mega-col-head">EMR &amp; Technology</span>
+              <ul class="br-mega-links">
+                <li><a href="/services/eclinicalworks-billing-services/" >eClinicalWorks Billing</a></li>
+                <li><a href="/services/emr-billing-platforms/" >EMR Billing Platforms</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Us removed — single CTA button in nav right handles this -->
+
+    </div>
+
+    <!-- Right -->
+    <div class="br-nav-right">
+      <a href="tel:+14072179281" class="br-nav-phone" aria-label="Call Billed Right">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 01.01 1.19 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        407-217-9281
+      </a>
+      <a href="https://hub.billedright.com/brhub/login?redirect=%2Fbrhub%2F%3F" class="br-nav-phone" aria-label="Client Portal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Client Portal
+      </a>
+      <a href="/contact/" class="br-btn br-btn-red br-btn-sm" style="color:#fff">Schedule an Executive Conversation</a>
+    </div>
+
+    <!-- Hamburger -->
+    <button class="br-hamburger" id="br-hamburger" aria-label="Toggle menu" aria-expanded="false" onclick="brToggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="br-mobile-menu" id="br-mobile-menu" role="dialog" aria-label="Mobile navigation">
+
+  <!-- Home -->
+  <a href="/" class="br-mob-direct" data-brpage="home">Home</a>
+  <a href="/why-billed-right/" class="br-mob-sub-link">Why Billed Right</a>
+  <a href="/about/" class="br-mob-sub-link">About Us</a>
+  <a href="/faq/" class="br-mob-sub-link">FAQ</a>
+  <a href="/testimonials/" class="br-mob-sub-link">Testimonials</a>
+  <span class="br-mob-sub-head">Company</span>
+  <a href="/leadership/" class="br-mob-sub-link indent">Leadership</a>
+  <a href="/careers-us/" class="br-mob-sub-link indent">Careers US</a>
+  <a href="/careers-india/" class="br-mob-sub-link indent">Careers India</a>
+  <a href="/awards/" class="br-mob-sub-link indent">Awards</a>
+  <a href="/recognition/" class="br-mob-sub-link indent">Recognition</a>
+  <a href="/locations/" class="br-mob-sub-link indent">Locations</a>
+
+  <!-- Who We Serve -->
+  <div class="br-mob-item" id="mob-serve">
+    <div class="br-mob-trigger" onclick="brToggleMob(this)">
+      Who We Serve
+      <span class="br-mob-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+    </div>
+    <div class="br-mob-sub">
+      <a href="/who-we-serve/" class="br-mob-sub-head" style="text-decoration:none;display:block">Who We Help</a>
+      <a href="/who-we-serve/cpas-healthcare-financial-advisors/" class="br-mob-sub-link">CPAs</a>
+      <a href="/services/" class="br-mob-sub-link">Private Practices</a>
+      <a href="/who-we-serve/private-equity/" class="br-mob-sub-link">Private Equity</a>
+      <span class="br-mob-sub-head">Revenue Cycle Management</span>
+      <a href="/services/insurance-eligibility/" class="br-mob-sub-link indent">Insurance Eligibility</a>
+      <a href="/services/charge-posting/" class="br-mob-sub-link indent">Charge Posting</a>
+      <a href="/services/documentation-review/" class="br-mob-sub-link indent">Documentation Review</a>
+      <a href="/services/claim-submission/" class="br-mob-sub-link indent">Claim Submission</a>
+      <a href="/services/denial-management/" class="br-mob-sub-link indent">Denial Management</a>
+      <a href="/services/payment-posting/" class="br-mob-sub-link indent">Payment Posting</a>
+      <a href="/services/patient-ar-collections/" class="br-mob-sub-link indent">Patient AR Collections</a>
+      <a href="/services/ar-follow-up/" class="br-mob-sub-link indent">Account Receivables Follow-up</a>
+      <a href="/services/reporting/" class="br-mob-sub-link indent">Reporting</a>
+      <a href="/services/account-management/" class="br-mob-sub-link indent">Account Management</a>
+      <span class="br-mob-sub-head">Support Services</span>
+      <a href="/services/credentialing/" class="br-mob-sub-link indent">Credentialing</a>
+      <a href="/services/authorizations/" class="br-mob-sub-link indent">Authorizations</a>
+      <a href="/services/medical-coding/" class="br-mob-sub-link indent">Medical Coding</a>
+      <a href="/services/documentation-management/" class="br-mob-sub-link indent">Documentation Management</a>
+      <a href="/services/contract-renegotiation/" class="br-mob-sub-link indent">Contract Renegotiation</a>
+      <span class="br-mob-sub-head">Getting Started</span>
+      <a href="/services/ar-rescue/" class="br-mob-sub-link indent">AR Rescue</a>
+      <a href="/services/financial-assessment/" class="br-mob-sub-link indent">Financial Assessment</a>
+    </div>
+  </div>
+
+  <!-- Credentialing -->
+  <a href="/services/credentialing/" class="br-mob-direct" data-brpage="credentialing">Credentialing</a>
+
+  <!-- Specialties -->
+  <div class="br-mob-item" id="mob-spec">
+    <div class="br-mob-trigger" onclick="brToggleMob(this)">
+      Specialties
+      <span class="br-mob-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+    </div>
+    <div class="br-mob-sub">
+      <span class="br-mob-sub-head">Medical Specialties</span>
+      <a href="/specialties/cardiology-rcm-services/" class="br-mob-sub-link">Cardiology</a>
+      <a href="/specialties/primary-care-rcm-services/" class="br-mob-sub-link">Primary Care</a>
+      <a href="/specialties/pain-management-rcm-services/" class="br-mob-sub-link">Pain Management</a>
+      <a href="/specialties/behavioral-health-rcm-services/" class="br-mob-sub-link">Behavioral Health</a>
+      <a href="/specialties/psychiatry-rcm-services/" class="br-mob-sub-link">Psychiatry</a>
+      <a href="/specialties/rheumatology-rcm-services/" class="br-mob-sub-link">Rheumatology</a>
+      <a href="/specialties/internal-medicine-rcm-services/" class="br-mob-sub-link">Internal Medicine</a>
+      <a href="/specialties/allergy-rcm-services/" class="br-mob-sub-link">Allergy</a>
+      <a href="/specialties/nephrology-rcm-services/" class="br-mob-sub-link">Nephrology</a>
+      <a href="/specialties/urgent-care-rcm-services/" class="br-mob-sub-link">Urgent Care</a>
+      <a href="/specialties/gastroenterology-rcm-services/" class="br-mob-sub-link">Gastroenterology</a>
+      <a href="/specialties/vascular-surgery-rcm-services/" class="br-mob-sub-link">Vascular Surgery</a>
+      <a href="/specialties/pulmonary-rcm-services/" class="br-mob-sub-link">Pulmonary</a>
+    </div>
+  </div>
+
+  <!-- Resources -->
+  <div class="br-mob-item" id="mob-res">
+    <div class="br-mob-trigger" onclick="brToggleMob(this)">
+      Resources
+      <span class="br-mob-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+    </div>
+    <div class="br-mob-sub">
+      <span class="br-mob-sub-head">Educational Resources</span>
+      <a href="/blog/" class="br-mob-sub-link">Blog</a>
+      <a href="/resources/" class="br-mob-sub-link">RCM Health Check</a>
+      <a href="/resources/" class="br-mob-sub-link">A/R Recovery Estimator</a>
+      <a href="/resources/" class="br-mob-sub-link">Medical Billing Outsourcing Calculator</a>
+      <a href="/resources/" class="br-mob-sub-link">How Much Revenue Are You Losing?</a>
+      <a href="/resources/" class="br-mob-sub-link">Claim Denial Impact Calculator</a>
+      <a href="/resources/" class="br-mob-sub-link">Is AI the Cure for Claim Denials?</a>
+      <a href="/resources/" class="br-mob-sub-link">Practice Profitability Scorecard</a>
+      <a href="/resources/" class="br-mob-sub-link">Front Desk Workflow Audit</a>
+      <span class="br-mob-sub-head">Case Studies</span>
+      <a href="/case-studies/" class="br-mob-sub-link" style="font-weight:700">All Case Studies</a>
+      <a href="/case-studies/primary-care/" class="br-mob-sub-link">Primary Care Case Study</a>
+      <a href="/case-studies/cardiology/" class="br-mob-sub-link">Cardiology Case Study</a>
+      <a href="/case-studies/allergy/" class="br-mob-sub-link">Allergy Practice Case Study</a>
+      <a href="/case-studies/credentialing/" class="br-mob-sub-link">Credentialing Case Study</a>
+      <span class="br-mob-sub-head">EMR &amp; Technology</span>
+      <a href="/services/eclinicalworks-billing-services/" class="br-mob-sub-link">eClinicalWorks Billing</a>
+      <a href="/services/emr-billing-platforms/" class="br-mob-sub-link">EMR Billing Platforms</a>
+    </div>
+  </div>
+
+  <!-- Contact Us -->
+  <a href="/contact/" class="br-mob-direct" data-brpage="contact">Contact Us</a>
+
+  <div class="br-mob-cta">
+    <a href="/contact/" class="br-btn br-btn-red" style="width:100%;justify-content:center;color:#fff">Schedule an Executive Conversation <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+
+  <a href="https://hub.billedright.com/brhub/login?redirect=%2Fbrhub%2F%3F" class="br-mob-direct">Client Portal</a>
+</div>
+
+<!-- Spacer for fixed nav -->
+<div style="height:60px" aria-hidden="true"></div>
+
+<script src="/assets/js/br-lead-form.js?v=1"></script>
+<script defer src="/assets/js/br-chat-widget.js?v=9"></script>
+<script defer src="/assets/js/br-analytics-events.js?v=2"></script>
+<script>
+/* The identity widget script above is now deferred, so window.netlifyIdentity
+   isn't guaranteed to exist yet at this point in parsing — wait for it. */
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", user => {
+      if (!user) {
+        window.netlifyIdentity.on("login", () => {
+          document.location.href = "/admin/";
+        });
+      }
+    });
+  }
+});
+</script>
+<script>
+/* Populates every form's hidden page_url field with the URL of the page
+   it was loaded on. Deferred to DOMContentLoaded — this nav fragment is
+   injected near the top of <body>, before the page's own forms (and
+   before the chat widget builds its own form), so a synchronous script
+   here would run before any of them exist in the DOM. This site is
+   fully static multi-page (no client-side routing), so "page load" and
+   "form render" always happen together — no need to re-populate later. */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('input[name="page_url"]').forEach(function (el) {
+    el.value = window.location.href;
+  });
+});
+</script>
+
+<!-- Microsoft Clarity — deferred until first genuine user interaction
+     (scroll, click, keydown, or touchstart), or a 5s fallback timeout so
+     no-interaction sessions still get tracked. Registers only lightweight
+     passive window listeners up front; the actual Clarity tag (and its
+     network request) doesn't load until one of those fires. Checked
+     against br-chat-widget.js and br-analytics-events.js: no conflicts —
+     their scroll/click/keydown listeners are scoped to specific elements
+     or `document` (not `window`), none call stopPropagation on these
+     event types, so this fires independently alongside them.
+
+     Consent-gated: this block only DEFINES window.brLoadClarity() (the
+     immediate loader) and window.brArmClarityDeferred() (arms the
+     interaction/timeout listeners above) — neither is called here. The
+     cookie-consent script below decides when/whether to call either one,
+     so Clarity can never fire before a visitor has made a consent choice,
+     even if the interaction/timeout condition is met first. -->
+<script type="text/javascript">
+(function() {
+  var loaded = false;
+  function loadClarity() {
+    if (loaded) return;
+    loaded = true;
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yiqpm5h0ek");
+  }
+  function armDeferred() {
+    function triggerLoad() {
+      loadClarity();
+      ['scroll','click','keydown','touchstart'].forEach(function(evt){
+        window.removeEventListener(evt, triggerLoad);
+      });
+    }
+    ['scroll','click','keydown','touchstart'].forEach(function(evt){
+      window.addEventListener(evt, triggerLoad, { passive: true });
+    });
+    setTimeout(triggerLoad, 5000);
+  }
+  window.brLoadClarity = loadClarity;
+  window.brArmClarityDeferred = armDeferred;
+})();
+</script>
+
+<!-- Cookie consent — gates the two Analytics-category scripts (GA4, which
+     is configured inside the Google Tag Manager container loaded via
+     window.brLoadGTM() in every page's <head>, and Microsoft Clarity,
+     defined just above) behind an explicit visitor choice. Necessary
+     scripts — br-lead-form.js's Zoho submission (fires only when a
+     visitor voluntarily submits a form with their own information),
+     br-chat-widget.js, br-analytics-events.js's dataLayer pushes (inert
+     without GTM loaded), and core site functionality — are unaffected and
+     always run, since none of them are passive tracking.
+
+     Consent is stored in localStorage as cookie_consent
+     ("accepted"/"rejected") + cookie_consent_date (ISO timestamp) and is
+     treated as expired after ~12 months, at which point the banner
+     reappears. If localStorage is unavailable (e.g. locked-down private
+     browsing), consent is treated as unset so we fail toward showing the
+     banner rather than silently loading analytics. -->
+<script>
+(function() {
+  'use strict';
+  var CONSENT_KEY = 'cookie_consent';
+  var CONSENT_DATE_KEY = 'cookie_consent_date';
+  var CONSENT_MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000;
+
+  function getStoredConsent() {
+    var value, dateStr;
+    try {
+      value = window.localStorage.getItem(CONSENT_KEY);
+      dateStr = window.localStorage.getItem(CONSENT_DATE_KEY);
+    } catch (e) {
+      return null;
+    }
+    if (!value || !dateStr) return null;
+    var storedDate = new Date(dateStr);
+    if (isNaN(storedDate.getTime())) return null;
+    if (Date.now() - storedDate.getTime() > CONSENT_MAX_AGE_MS) return null;
+    return (value === 'accepted' || value === 'rejected') ? value : null;
+  }
+
+  function storeConsent(choice) {
+    try {
+      window.localStorage.setItem(CONSENT_KEY, choice);
+      window.localStorage.setItem(CONSENT_DATE_KEY, new Date().toISOString());
+    } catch (e) {
+      // Storage blocked — the banner will simply re-show on the next
+      // page load, which is the safe failure mode.
+    }
+  }
+
+  function loadAnalyticsImmediately() {
+    if (typeof window.brLoadGTM === 'function') window.brLoadGTM();
+    if (typeof window.brLoadClarity === 'function') window.brLoadClarity();
+  }
+
+  function armAnalyticsDeferred() {
+    // GTM was never deferred (it loads as soon as consent allows it, same
+    // as its original unconditional behavior); Clarity keeps its existing
+    // interaction/5s-timeout deferral for returning, already-consented
+    // visitors.
+    if (typeof window.brLoadGTM === 'function') window.brLoadGTM();
+    if (typeof window.brArmClarityDeferred === 'function') window.brArmClarityDeferred();
+  }
+
+  // While the banner is visible, it shares the bottom-right corner of the
+  // viewport with br-chat-widget.js's launcher/teaser/FAB menu (all
+  // position:fixed there too). Rather than hardcoding offsets that would
+  // drift out of sync with that file's own values, measure the banner's
+  // actual rendered height and push those elements up by exactly that
+  // much via a CSS custom property, restoring them the moment the banner
+  // closes.
+  var bannerResizeHandler = null;
+  function ensureBannerOffsetStyle() {
+    if (document.getElementById('br-cookie-banner-offset-style')) return;
+    var style = document.createElement('style');
+    style.id = 'br-cookie-banner-offset-style';
+    style.textContent =
+      'body.br-cookie-banner-open #br-chat-launcher{bottom:calc(var(--br-banner-h,90px) + 24px)!important}' +
+      'body.br-cookie-banner-open #br-chat-teaser{bottom:calc(var(--br-banner-h,90px) + 82px)!important}' +
+      'body.br-cookie-banner-open #br-fab-menu{bottom:calc(var(--br-banner-h,90px) + 92px)!important}';
+    document.head.appendChild(style);
+  }
+  function measureBannerHeight() {
+    var el = document.getElementById('br-cookie-banner');
+    if (el) document.documentElement.style.setProperty('--br-banner-h', el.offsetHeight + 'px');
+  }
+
+  function hideBanner() {
+    var el = document.getElementById('br-cookie-banner');
+    if (el) el.parentNode.removeChild(el);
+    document.body.classList.remove('br-cookie-banner-open');
+    if (bannerResizeHandler) {
+      window.removeEventListener('resize', bannerResizeHandler);
+      bannerResizeHandler = null;
+    }
+  }
+
+  function buildBanner() {
+    var banner = document.createElement('div');
+    banner.id = 'br-cookie-banner';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Cookie consent');
+    banner.style.cssText =
+      'position:fixed;left:0;right:0;bottom:0;z-index:99999;' +
+      'background:#31425E;color:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;' +
+      'padding:18px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;' +
+      'gap:16px 24px;box-shadow:0 -8px 32px rgba(26,37,53,.35)';
+
+    var text = document.createElement('p');
+    text.style.cssText =
+      'margin:0;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.85);' +
+      'flex:1 1 320px;max-width:640px';
+    text.innerHTML =
+      'We use cookies for essential site functionality and, with your consent, for analytics. ' +
+      '<a href="/privacy-policy/" style="color:#fff;text-decoration:underline;font-weight:600">Read our Privacy Policy</a>.';
+
+    var actions = document.createElement('div');
+    actions.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;flex-shrink:0';
+
+    var acceptBtn = document.createElement('button');
+    acceptBtn.type = 'button';
+    acceptBtn.textContent = 'Accept All';
+    acceptBtn.style.cssText =
+      'background:#BA2025;color:#fff;border:none;border-radius:8px;padding:11px 22px;' +
+      'font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap';
+    acceptBtn.addEventListener('click', function() {
+      storeConsent('accepted');
+      hideBanner();
+      loadAnalyticsImmediately();
+    });
+
+    var rejectBtn = document.createElement('button');
+    rejectBtn.type = 'button';
+    rejectBtn.textContent = 'Reject Non-Essential';
+    rejectBtn.style.cssText =
+      'background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:8px;' +
+      'padding:11px 22px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap';
+    rejectBtn.addEventListener('click', function() {
+      storeConsent('rejected');
+      hideBanner();
+    });
+
+    actions.appendChild(acceptBtn);
+    actions.appendChild(rejectBtn);
+    banner.appendChild(text);
+    banner.appendChild(actions);
+    return banner;
+  }
+
+  function showBanner() {
+    if (document.getElementById('br-cookie-banner')) return;
+    function render() {
+      ensureBannerOffsetStyle();
+      document.body.appendChild(buildBanner());
+      document.body.classList.add('br-cookie-banner-open');
+      measureBannerHeight();
+      bannerResizeHandler = measureBannerHeight;
+      window.addEventListener('resize', bannerResizeHandler);
+    }
+    if (document.body) render();
+    else document.addEventListener('DOMContentLoaded', render);
+  }
+
+  var consent = getStoredConsent();
+  if (consent === 'accepted') {
+    armAnalyticsDeferred();
+  } else if (consent === 'rejected') {
+    // Valid, stored rejection — no banner, no analytics load, this visit
+    // or any future one until the choice expires or is cleared.
+  } else {
+    showBanner();
+  }
+
+  window.brConsentAnalyticsAllowed = function() {
+    return getStoredConsent() === 'accepted';
+  };
+})();
+</script>
+
 
 <main id="brpage-private-equity" class="br-page active" aria-label="Private equity revenue cycle operating partner page">
 
@@ -2121,7 +2700,7 @@ html, body { margin: 0; padding: 0; overflow-x: hidden; }
             <li><a href="/who-we-serve/" style="color:var(--brand);font-weight:700">See All Who We Serve Pages</a></li>
             <li><a href="/who-we-serve/cpas-healthcare-financial-advisors/">CPAs &amp; Healthcare Financial Advisors</a></li>
             <li><a href="/services/">Private Practices</a></li>
-            <li><a href="/private-equity/">Private Equity</a></li>
+            <li><a href="/who-we-serve/private-equity/">Private Equity</a></li>
           </ul>
         </div>
         <div class="br-form-card br-reveal">
@@ -2142,7 +2721,104 @@ html, body { margin: 0; padding: 0; overflow-x: hidden; }
 
 </main>
 
-{{FOOTER}}
+<footer class="br-footer" role="contentinfo">
+  <div class="br-wrap">
+    <div class="br-footer-grid">
+
+      <!-- Col 1: Logo + Address + Subscribe + Follow Us -->
+      <div>
+        <img src="/assets/images/billedright-logo-white.png" alt="Billed Right — Where We Bill Right" width="250" height="100" style="display:block;height:50px;width:auto;max-width:200px;margin-bottom:14px">
+        <p class="br-footer-address">256 Rangeline Road,<br>Longwood, Florida 32750.</p>
+        <div class="br-footer-subscribe">
+          <h5>Subscribe</h5>
+          <div class="br-footer-subscribe-form">
+            <input type="email" placeholder="Your email address" aria-label="Email address">
+            <button type="button">Submit</button>
+          </div>
+        </div>
+        <div class="br-footer-social" style="margin-top:18px">
+          <a href="https://www.facebook.com/billedright/" class="br-social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <span class="br-social-icon"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></span>
+          </a>
+          <a href="https://x.com/billedright" class="br-social-link" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">
+            <span class="br-social-icon"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.261 5.638L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" fill="#fff"/></svg></span>
+          </a>
+          <a href="https://www.linkedin.com/company/billed-right/" class="br-social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <span class="br-social-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+          </a>
+          <a href="https://www.youtube.com/@billedright" class="br-social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+            <span class="br-social-icon"><svg viewBox="0 0 24 24" fill="white"><path fill-rule="evenodd" clip-rule="evenodd" d="M19.812 5.418c.861.23 1.538.907 1.768 1.768C21.998 8.746 22 12 22 12s0 3.255-.418 4.814a2.504 2.504 0 0 1-1.768 1.768c-1.56.419-7.814.419-7.814.419s-6.255 0-7.814-.419a2.505 2.505 0 0 1-1.768-1.768C2 15.255 2 12 2 12s0-3.255.417-4.814a2.507 2.507 0 0 1 1.768-1.768C5.744 5 11.998 5 11.998 5s6.255 0 7.814.418ZM15.194 12 10 15V9l5.194 3Z"/></svg></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Solutions -->
+      <div class="br-footer-col">
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="/services/">Revenue Cycle Management</a></li>
+          <li><a href="/services/denial-management/">Denial Management</a></li>
+          <li><a href="/services/medical-coding/">Medical Coding</a></li>
+          <li><a href="/services/credentialing/">Credentialing</a></li>
+          <li><a href="/services/insurance-eligibility/">Insurance Eligibility</a></li>
+          <li><a href="/services/ar-follow-up/">A/R Follow-Up</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Who We Serve + Technology & Revenue Intelligence -->
+      <div class="br-footer-col">
+        <h4>Who We Serve</h4>
+        <ul>
+          <li><a href="/who-we-serve/private-equity/">Private Equity-Backed Healthcare</a></li>
+          <li><a href="/why-billed-right/">Why Billed Right</a></li>
+        </ul>
+        <h4 style="margin-top:22px">Technology &amp; Revenue Intelligence</h4>
+        <ul>
+          <li><a href="/services/emr-billing-platforms/">EMR &amp; Billing Platforms</a></li>
+          <li><a href="/services/eclinicalworks-billing-services/">eClinicalWorks Billing</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Specialties -->
+      <div class="br-footer-col">
+        <h4>Specialties</h4>
+        <ul>
+          <li><a href="/specialties/cardiology-rcm-services/">Cardiology</a></li>
+          <li><a href="/specialties/pain-management-rcm-services/">Pain Management</a></li>
+          <li><a href="/specialties/internal-medicine-rcm-services/">Internal Medicine</a></li>
+          <li><a href="/specialties/behavioral-health-rcm-services/">Behavioral Health</a></li>
+          <li><a href="/specialties/">All Specialties</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 5: Resources + Company -->
+      <div class="br-footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="/resources/">Resource Center</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/testimonials/">Testimonials</a></li>
+        </ul>
+        <h4 style="margin-top:22px">Company</h4>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/leadership/">Leadership</a></li>
+          <li><a href="/careers-us/">Careers</a></li>
+          <li><a href="/awards/">Awards &amp; Recognition</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="br-footer-bottom">
+      <span>© 2026 Billed Right. All rights reserved. &nbsp;|&nbsp; <a href="/privacy-policy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="/terms-and-conditions/">Terms &amp; Conditions</a> &nbsp;|&nbsp; <a href="/sms-consent/">SMS Consent</a> &nbsp;|&nbsp; <a href="/sitemap.xml">Sitemap</a></span>
+      <div class="br-footer-badges"><span>HIPAA Compliant</span><span>AAPC Certified</span></div>
+    </div>
+  </div>
+</footer>
+
 
 </div>
 <script>

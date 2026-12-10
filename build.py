@@ -108,7 +108,7 @@ PAGE_OUTPUT_PATHS = {
     "leadership": "leadership/index.html",
     "awards": "awards/index.html",
     "recognition": "recognition/index.html",
-    "private-equity": "private-equity/index.html",
+    "who-we-serve/private-equity": "who-we-serve/private-equity/index.html",
     "who-we-serve": "who-we-serve/index.html",
     "who-we-serve/cpas-healthcare-financial-advisors": "who-we-serve/cpas-healthcare-financial-advisors/index.html",
     # Redirect-landing page for the retired Custom Billing Service of Ohio
