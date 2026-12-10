@@ -1664,6 +1664,9 @@ html, body { margin: 0; padding: 0; overflow-x: hidden; }
 .br-emr-tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
 .br-emr-tag { font-size: 11.5px; font-weight: 600; color: var(--navy); background: var(--bg-light); border: 1px solid var(--border); padding: 5px 12px; border-radius: 30px; }
 .br-emr-platform-label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--brand); margin-bottom: 8px; }
+.br-final-cta .br-cta-alt { max-width: none; margin: 22px auto 0; font-size: 14.5px; color: rgba(255,255,255,.78); }
+.br-final-cta .br-cta-alt a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; display: inline-block; padding: 10px 2px; }
+.br-final-cta .br-cta-alt a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -2001,7 +2004,7 @@ html, body { margin: 0; padding: 0; overflow-x: hidden; }
 
 <script src="/assets/js/br-lead-form.js?v=1"></script>
 <script defer src="/assets/js/br-chat-widget.js?v=9"></script>
-<script defer src="/assets/js/br-analytics-events.js?v=1"></script>
+<script defer src="/assets/js/br-analytics-events.js?v=2"></script>
 <script>
 /* The identity widget script above is now deferred, so window.netlifyIdentity
    isn't guaranteed to exist yet at this point in parsing — wait for it. */
@@ -2358,6 +2361,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <div class="br-cta-row">
           <a href="/contact/" class="br-btn br-btn-red br-btn-lg">Ask About Your EMR Platform <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
+        <p class="br-cta-alt">Not ready to talk yet? <a href="/resources/rcm-health-check-quiz/" data-br-offer="health-check">Take the free RCM Health Check</a>. Seven questions, no email required.</p>
       </div>
     </div>
   </section>

@@ -41,6 +41,17 @@
         return;
       }
 
+      var offerLink = e.target.closest('a[data-br-offer]');
+      if (offerLink) {
+        push('cta_click', {
+          cta_text: offerLink.textContent.trim(),
+          cta_href: offerLink.getAttribute('href'),
+          cta_style: 'offer',
+          page_path: window.location.pathname,
+        });
+        return;
+      }
+
       var subscribeBtn = e.target.closest('.br-footer-subscribe-form button');
       if (subscribeBtn) {
         push('newsletter_signup_click', { page_path: window.location.pathname });
