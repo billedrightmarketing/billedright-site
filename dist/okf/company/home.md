@@ -11,7 +11,7 @@ tags: [company]
 Billed Right is a US medical billing company since 2006: $2B+ billed, less than 24 days in A/R and 94% client retention.
 
 ## On This Page
-- Numbers that move the P&L, not vanity metrics.
+- Results Physicians and Practice Leaders Can Measure
 - Whatever's driving the decision, we've built the operating model for it.
 - Revenue operations become harder as healthcare organizations grow and change.
 - Experienced RCM. Intelligent execution. Executive visibility.
