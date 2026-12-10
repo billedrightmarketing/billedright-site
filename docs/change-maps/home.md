@@ -222,3 +222,12 @@ No component/architecture rebuild implied by this map — copy, labeling, and or
 
 ## ACCEPTANCE TEST
 Would a CEO/CFO/COO of a 300-provider group conclude within seconds that Billed Right is an experienced enterprise RCM organization, that the promise is stronger financial performance, and that technology/AI are mechanisms rather than the product? See full 14-point test preserved in `docs/PAGE_CHANGE_MAP_TEMPLATE.md`.
+
+## UPDATE: Keyword and conversion pass (Dec 2026)
+- ADD: hero paragraph now opens with "Billed Right is a revenue cycle management company delivering outsourced medical billing services for healthcare organizations." (LSI: medical billing services; revenue cycle management company; outsourced medical billing). Enterprise statement retained.
+- FIX: 6 service card links now point to `/services/...` (were old URLs that relied on 301s).
+- ADD: Pulmonary tile so the specialties grid links all 13 specialty pages (grid is 7 columns on desktop).
+- ADD: visible 5-question FAQ (details/summary) with FAQPage JSON-LD synced to it. Pricing answer ("no setup fees, no long-term contracts") removed because it is not in the claims register.
+- ADD: RCM Health Check button beside the executive CTA in the hero (replaces "Explore Our Approach"), and an offer line under the final CTA.
+- RETAIN: case-study strip (Cardiology, Primary Care, Allergy).
+- VALIDATE: `/revenue-cycle-management-company/` 301s to `/about/` in netlify.toml; confirm whether it should go to `/`.
