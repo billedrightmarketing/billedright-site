@@ -206,6 +206,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://billedright.com/who-we-serve/private-practices/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://billedright.com/who-we-serve/physician-groups/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://billedright.com/services/eclinicalworks-billing-services/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

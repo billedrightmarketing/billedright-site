@@ -32,12 +32,14 @@ website content. Each concept links back to its live page via its
 - [Medical Billing Partner for Healthcare CPAs | Billed Right](./company/cpas-healthcare-financial-advisors.md)
 - [Medical Billing Services in Miami, FL | Billed Right](./company/miami-fl.md)
 - [Medical Billing for Physician Groups | Billed Right](./company/who-we-serve.md)
+- [Medical Billing for Private Practices | Billed Right](./company/private-practices.md)
 - [Medical Billing in St. Petersburg, FL | Billed Right](./company/st-petersburg-fl.md)
 - [Orlando Medical Billing Services | Billed Right](./company/orlando-fl.md)
 - [Payer Enrollment Backlog Revenue Impact Calculator | Billed Right](./company/payer-enrollment-backlog-calculator.md)
 - [Prior Authorization Burden Calculator | Billed Right](./company/prior-authorization-burden-calculator.md)
 - [Private Equity RCM Partner for Platforms | Billed Right](./company/private-equity.md)
 - [RCM Health Check Quiz | Billed Right](./company/rcm-health-check-quiz.md)
+- [RCM for Multi-Specialty Physician Groups | Billed Right](./company/physician-groups.md)
 - [Why Outsource Medical Billing to Billed Right](./company/why-billed-right.md)
 
 ## Services

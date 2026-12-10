@@ -115,6 +115,8 @@ PAGE_OUTPUT_PATHS = {
     "locations/jacksonville-fl": "locations/jacksonville-fl/index.html",
     "locations/st-petersburg-fl": "locations/st-petersburg-fl/index.html",
     "locations/ohio": "locations/ohio/index.html",
+    "who-we-serve/private-practices": "who-we-serve/private-practices/index.html",
+    "who-we-serve/physician-groups": "who-we-serve/physician-groups/index.html",
     "who-we-serve": "who-we-serve/index.html",
     "who-we-serve/cpas-healthcare-financial-advisors": "who-we-serve/cpas-healthcare-financial-advisors/index.html",
     # Redirect-landing page for the retired Custom Billing Service of Ohio
