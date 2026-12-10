@@ -105,3 +105,7 @@ Allowed statuses:
 | Denial Management card: "Recover up to 90% of revenue lost to denied claims." (typo fixed in T18, claim unchanged) | `/services/` (Denial Management card) | NEEDS VERIFICATION | Listed under "90% denied claims recoverable" in docs/BILLED_RIGHT_FACTS_AND_GUARDRAILS.md; not stated on the Denial Management page. Consider softening or sourcing before launch | Marketing / Compliance | N/A | As written once sourced | Confirm or soften | Before launch |
 
 | "No setup fees / no long-term contracts / percentage-of-collections pricing" (hidden FAQ schema on 10 pages) | Removed Dec 2026 | REMOVED | Leadership confirmed Billed Right DOES charge setup fees and uses long-term contracts; the claim was inaccurate. Do not reintroduce. | Pricing | n/a | n/a | n/a | 2026-12-10 |
+
+| Location pages: Longwood HQ, Miami office, North Canton OH office, Custom Billing Services of Ohio rebrand with same local team | /locations/* | VERIFIED | Taken from existing /locations/ and /welcome-cbs/ pages | Locations | n/a | n/a | Live | 2026-12-10 |
+| Location pages: Florida/Ohio payer mix and Medicaid managed care statements | /locations/florida/, miami-fl, ohio | NEEDS VERIFICATION | General statement, not sourced; no Billed Right-specific plan expertise claimed | Locations | n/a | n/a | Live | 2026-12-10 |
+| Location pages: bilingual statements, RSI acquisition/Miami clients, "15 minutes from Orlando", Florida client results | ticket only | NOT USED | No source on site; omitted until leadership confirms | Locations | n/a | n/a | Not published | 2026-12-10 |

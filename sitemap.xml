@@ -261,6 +261,36 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://billedright.com/locations/florida/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://billedright.com/locations/orlando-fl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://billedright.com/locations/miami-fl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://billedright.com/locations/jacksonville-fl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://billedright.com/locations/st-petersburg-fl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://billedright.com/locations/ohio/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://billedright.com/careers-us/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>

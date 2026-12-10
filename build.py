@@ -109,6 +109,12 @@ PAGE_OUTPUT_PATHS = {
     "awards": "awards/index.html",
     "recognition": "recognition/index.html",
     "who-we-serve/private-equity": "who-we-serve/private-equity/index.html",
+    "locations/florida": "locations/florida/index.html",
+    "locations/orlando-fl": "locations/orlando-fl/index.html",
+    "locations/miami-fl": "locations/miami-fl/index.html",
+    "locations/jacksonville-fl": "locations/jacksonville-fl/index.html",
+    "locations/st-petersburg-fl": "locations/st-petersburg-fl/index.html",
+    "locations/ohio": "locations/ohio/index.html",
     "who-we-serve": "who-we-serve/index.html",
     "who-we-serve/cpas-healthcare-financial-advisors": "who-we-serve/cpas-healthcare-financial-advisors/index.html",
     # Redirect-landing page for the retired Custom Billing Service of Ohio

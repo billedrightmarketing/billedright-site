@@ -194,16 +194,24 @@
 #   /front-desk-workflow-audit/ (resource retired)
 #
 # Flagged, no redirect yet (revisit later):
-#   /medical-billing-services-jacksonville-florida/
 #   /medical-billing-services-in-port-st-lucie-florida/
 #   /medical-billing-services-in-hialeah-florida-billed-right/
-#   /medical-billing-services-in-st-petersburg-florida-billed-right/
 #     -> city pages are planned but don't exist yet
 #   /service/pain-areas/
 #     -> possible page to recreate (provider pain areas), no target yet
 # ═══════════════════════════════════════════════════════════════
 
 # --- Page_Sitemap ---
+[[redirects]]
+  from = "/medical-billing-services-in-st-petersburg-florida-billed-right/"
+  to = "/locations/st-petersburg-fl/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/medical-billing-services-jacksonville-florida/"
+  to = "/locations/jacksonville-fl/"
+  status = 301
+  force = true
 [[redirects]]
   from = "/pain-management/"
   to = "/specialties/pain-management-rcm-services/"
@@ -226,17 +234,17 @@
   force = true
 [[redirects]]
   from = "/billed-right-miami/"
-  to = "/locations/"
+  to = "/locations/miami-fl/"
   status = 301
   force = true
 [[redirects]]
   from = "/billed-right-orlando/"
-  to = "/locations/"
+  to = "/locations/orlando-fl/"
   status = 301
   force = true
 [[redirects]]
   from = "/medical-billing-in-ohio/"
-  to = "/welcome-cbs/"
+  to = "/locations/ohio/"
   status = 301
   force = true
 [[redirects]]

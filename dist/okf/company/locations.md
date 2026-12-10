@@ -16,6 +16,7 @@ Billed Right is headquartered in Longwood, Florida, serving practices in Orlando
 - A Global Team. A Single Standard.
 - We Serve Practices Nationwide.
 - Common Questions About Our Locations
+- Medical Billing Services by Location
 - Ready to Work With a Team That Operates at Scale?
 
 [View live page](https://billedright.com/locations/)
