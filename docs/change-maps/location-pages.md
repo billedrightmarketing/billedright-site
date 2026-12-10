@@ -28,3 +28,8 @@ Existing /locations/ page (added a "by location" link row); site CSS and compone
 - Florida and Ohio Medicaid managed care / payer statements are general and unsourced by Billed Right; marketing to review.
 - Confirm whether the Ohio 301 should replace the earlier /welcome-cbs/ target.
 - Confirm Orlando/Florida status ("Needs Decision" in ticket) before pushing.
+
+## UPDATE: Internal linking pass (Dec 2026)
+- Footer: Private Practices and Physician Groups added under Who We Serve; new "Locations" list (Florida, Orlando, Miami, Jacksonville, St. Petersburg, Ohio) on every page.
+- "Related resources" block (case studies, free tools, FAQ, who we serve, where we work) added to 18 service-type pages and all 13 specialty pages; a related-links block added to all 8 new location and Who We Serve pages.
+- Welcome CBS: 7 old URLs replaced with current /services/ URLs.
