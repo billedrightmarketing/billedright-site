@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Careers India | Join the Billed Right Team in India"
-description: "Join Billed Right’s India team in Chennai or Trichy: a purpose-driven healthcare RCM company with a culture built on growth, innovation, and supporting each other."
+title: "Medical Billing Jobs in Chennai | Billed Right Careers"
+description: "Medical billing and AR caller jobs in Chennai with Billed Right. View openings and apply."
 resource: https://billedright.com/careers-india/
 tags: [company]
 ---
 
-# Careers India | Join the Billed Right Team in India
+# Medical Billing Jobs in Chennai | Billed Right Careers
 
-Join Billed Right’s India team in Chennai or Trichy: a purpose-driven healthcare RCM company with a culture built on growth, innovation, and supporting each other.
+Medical billing and AR caller jobs in Chennai with Billed Right. View openings and apply.
 
 ## On This Page
 - What's the best thing about working at Billed Right?

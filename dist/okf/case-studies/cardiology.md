@@ -1,14 +1,14 @@
 ---
 type: CaseStudyPage
-title: "Cardiology Billing Case Study: Revenue Cycle Transformation | Billed Right"
-description: "See how Billed Right transformed a cardiology group's revenue cycle, fixing prior auth gaps, claim submission delays, and inefficient coding to drive financial growth."
+title: "Cardiology Billing Case Study: Denials Cut in 60 Days"
+description: "Starting situation, what Billed Right changed and the measured results. See how a practice like yours improved collections."
 resource: https://billedright.com/case-studies/cardiology/
 tags: [case-study]
 ---
 
-# Cardiology Billing Case Study: Revenue Cycle Transformation | Billed Right
+# Cardiology Billing Case Study: Denials Cut in 60 Days
 
-See how Billed Right transformed a cardiology group's revenue cycle, fixing prior auth gaps, claim submission delays, and inefficient coding to drive financial growth.
+Starting situation, what Billed Right changed and the measured results. See how a practice like yours improved collections.
 
 ## On This Page
 - Our Client

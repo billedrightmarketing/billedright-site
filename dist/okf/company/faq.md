@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Frequently Asked Questions | Medical Billing & RCM | Billed Right"
-description: "Get answers to common questions about Billed Right's medical billing and RCM services: claims, compliance, specialties, team, and more."
+title: "Medical Billing FAQs: Cost, Switching, Results"
+description: "Answers to common medical billing questions: pricing, onboarding time, EHR access, reporting, HIPAA and what happens to old A/R."
 resource: https://billedright.com/faq/
 tags: [company]
 ---
 
-# Frequently Asked Questions | Medical Billing & RCM | Billed Right
+# Medical Billing FAQs: Cost, Switching, Results
 
-Get answers to common questions about Billed Right's medical billing and RCM services: claims, compliance, specialties, team, and more.
+Answers to common medical billing questions: pricing, onboarding time, EHR access, reporting, HIPAA and what happens to old A/R.
 
 ## On This Page
 - We're happy to help.

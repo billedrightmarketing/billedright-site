@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Billed Right Office Locations | Medical Billing Services Nationwide"
-description: "Billed Right operates from offices in Florida, Ohio, and India, serving medical practices across the United States with expert revenue cycle management since 2006."
+title: "Medical Billing Company in Florida | Billed Right Locations"
+description: "Billed Right is headquartered in Longwood, Florida, serving practices in Orlando and across the US. Find our offices."
 resource: https://billedright.com/locations/
 tags: [company]
 ---
 
-# Billed Right Office Locations | Medical Billing Services Nationwide
+# Medical Billing Company in Florida | Billed Right Locations
 
-Billed Right operates from offices in Florida, Ohio, and India, serving medical practices across the United States with expert revenue cycle management since 2006.
+Billed Right is headquartered in Longwood, Florida, serving practices in Orlando and across the US. Find our offices.
 
 ## On This Page
 - United States Offices

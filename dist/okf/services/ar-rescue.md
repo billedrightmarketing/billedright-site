@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "AR Rescue: Recover Aged Claims Fast | Billed Right"
+title: "Old A/R Recovery Services | AR Rescue by Billed Right"
 description: "AR Rescue is a contained, contingency based engagement that goes after claims aged 90+ days. No retainer, no long term commitment. You pay only on what we recover."
 resource: https://billedright.com/services/ar-rescue/
 tags: [service]
 ---
 
-# AR Rescue: Recover Aged Claims Fast | Billed Right
+# Old A/R Recovery Services | AR Rescue by Billed Right
 
 AR Rescue is a contained, contingency based engagement that goes after claims aged 90+ days. No retainer, no long term commitment. You pay only on what we recover.
 

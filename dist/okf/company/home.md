@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Billed Right: Enterprise Revenue Cycle Management & Revenue Performance Partner"
-description: "Billed Right helps healthcare organizations strengthen financial performance through enterprise Revenue Cycle Management: $2B+ billed, less than 24-day average A/R, 94% client retention. Schedule an executive conversation."
+title: "Billed Right: Enterprise Revenue Cycle Management"
+description: "Billed Right is a US medical billing company since 2006: $2B+ billed, less than 24 days in A/R and 94% client retention."
 resource: https://billedright.com/
 tags: [company]
 ---
 
-# Billed Right: Enterprise Revenue Cycle Management & Revenue Performance Partner
+# Billed Right: Enterprise Revenue Cycle Management
 
-Billed Right helps healthcare organizations strengthen financial performance through enterprise Revenue Cycle Management: $2B+ billed, less than 24-day average A/R, 94% client retention. Schedule an executive conversation.
+Billed Right is a US medical billing company since 2006: $2B+ billed, less than 24 days in A/R and 94% client retention.
 
 ## On This Page
 - Numbers that move the P&L, not vanity metrics.

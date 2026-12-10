@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Revenue Cycle Management for CPAs & Healthcare Advisors | Billed Right"
-description: "Billed Right helps CPAs and healthcare financial advisors identify revenue-cycle leakage, improve A/R and collections, and give medical-practice clients clearer RCM data for better financial decisions."
+title: "Medical Billing Partner for Healthcare CPAs | Billed Right"
+description: "CPAs and advisors: refer practice clients to a billing partner that delivers clean books, monthly reporting and audit-ready A/R."
 resource: https://billedright.com/who-we-serve/cpas-healthcare-financial-advisors/
 tags: [company]
 ---
 
-# Revenue Cycle Management for CPAs & Healthcare Advisors | Billed Right
+# Medical Billing Partner for Healthcare CPAs | Billed Right
 
-Billed Right helps CPAs and healthcare financial advisors identify revenue-cycle leakage, improve A/R and collections, and give medical-practice clients clearer RCM data for better financial decisions.
+CPAs and advisors: refer practice clients to a billing partner that delivers clean books, monthly reporting and audit-ready A/R.
 
 ## On This Page
 - You See the Financial Symptom. We Find the Revenue-Cycle Root Cause.
