@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Medical Billing Account Management Services | Billed Right"
+title: "Dedicated Medical Billing Account Manager | Billed Right"
 description: "Dedicated account management from Billed Right: a single point of contact, weekly calls, and real-time support for your entire revenue cycle since 2006."
 resource: https://billedright.com/services/account-management/
 tags: [service]
 ---
 
-# Medical Billing Account Management Services | Billed Right
+# Dedicated Medical Billing Account Manager | Billed Right
 
 Dedicated account management from Billed Right: a single point of contact, weekly calls, and real-time support for your entire revenue cycle since 2006.
 

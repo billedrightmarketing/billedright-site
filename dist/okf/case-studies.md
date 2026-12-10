@@ -1,12 +1,12 @@
 ---
 type: CaseStudyPage
-title: "Case Studies | Real Practice Results | Billed Right"
+title: "Medical Billing Case Studies | Billed Right"
 description: "Composite, HIPAA-safe summaries of how practices across specialties improved collections, shrank A/R, and recovered denied revenue with Billed Right."
 resource: https://billedright.com/case-studies/
 tags: [case-study]
 ---
 
-# Case Studies | Real Practice Results | Billed Right
+# Medical Billing Case Studies | Billed Right
 
 Composite, HIPAA-safe summaries of how practices across specialties improved collections, shrank A/R, and recovered denied revenue with Billed Right.
 

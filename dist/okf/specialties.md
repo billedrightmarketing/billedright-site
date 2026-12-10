@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
 title: "Specialty Medical Billing Services | Billed Right"
-description: "One generic biller costs you 6-figures a year. Billed Right fields specialty-trained billers across 20+ medical specialties, from cardiology to behavioral health."
+description: "Specialty-trained billing teams for cardiology, behavioral health, pain management, GI, nephrology and more. Find your specialty."
 resource: https://billedright.com/specialties/
 tags: [specialty]
 ---
 
 # Specialty Medical Billing Services | Billed Right
 
-One generic biller costs you 6-figures a year. Billed Right fields specialty-trained billers across 20+ medical specialties, from cardiology to behavioral health.
+Specialty-trained billing teams for cardiology, behavioral health, pain management, GI, nephrology and more. Find your specialty.
 
 ## On This Page
 - Pick your specialty. See the lift.

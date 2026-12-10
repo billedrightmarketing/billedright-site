@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "eClinicalWorks Medical Billing Services | Billed Right"
+title: "eClinicalWorks Billing Services | Billed Right"
 description: "Billed Right has worked inside eClinicalWorks for 20 years: setup, billing, reporting, and new practice onboarding. All included, all in your eCW."
 resource: https://billedright.com/services/eclinicalworks-billing-services/
 tags: [service]
 ---
 
-# eClinicalWorks Medical Billing Services | Billed Right
+# eClinicalWorks Billing Services | Billed Right
 
 Billed Right has worked inside eClinicalWorks for 20 years: setup, billing, reporting, and new practice onboarding. All included, all in your eCW.
 

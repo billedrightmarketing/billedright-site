@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Patient AR Collections Services for Medical Practices | Billed Right"
+title: "Patient Collections and Billing Services | Billed Right"
 description: "Recover outstanding patient balances with Billed Right: patient statements, inbound call handling, and AR follow-up to maximize collections since 2006."
 resource: https://billedright.com/services/patient-ar-collections/
 tags: [service]
 ---
 
-# Patient AR Collections Services for Medical Practices | Billed Right
+# Patient Collections and Billing Services | Billed Right
 
 Recover outstanding patient balances with Billed Right: patient statements, inbound call handling, and AR follow-up to maximize collections since 2006.
 

@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Pain Management Revenue Cycle Management & Billing Services | Billed Right"
-description: "Pain Management RCM for growing and multi-provider organizations. Improve A/R, denials, payer visibility and revenue-cycle performance with Billed Right."
+title: "Pain Management Billing Services | Billed Right"
+description: "Pain management billing services for injections, ablations and prior authorization. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/pain-management-rcm-services/
 tags: [specialty]
 ---
 
-# Pain Management Revenue Cycle Management & Billing Services | Billed Right
+# Pain Management Billing Services | Billed Right
 
-Pain Management RCM for growing and multi-provider organizations. Improve A/R, denials, payer visibility and revenue-cycle performance with Billed Right.
+Pain management billing services for injections, ablations and prior authorization. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Pain Management Organizations Can Expect From Billed Right

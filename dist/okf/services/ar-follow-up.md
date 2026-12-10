@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Insurance A/R Follow-Up Services | Billed Right"
+title: "Accounts Receivable Management Services | Billed Right"
 description: "Stop losing revenue to claims stuck in payer processing. Billed Right’s insurance A/R follow-up works every unpaid claim on a set cadence so nothing ages past an appeal deadline, since 2006."
 resource: https://billedright.com/services/ar-follow-up/
 tags: [service]
 ---
 
-# Insurance A/R Follow-Up Services | Billed Right
+# Accounts Receivable Management Services | Billed Right
 
 Stop losing revenue to claims stuck in payer processing. Billed Right’s insurance A/R follow-up works every unpaid claim on a set cadence so nothing ages past an appeal deadline, since 2006.
 

@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Allergy & Immunology Revenue Cycle Management | Billed Right"
-description: "15+ years of Allergy & Immunology RCM experience with immunotherapy billing, eClinicalWorks and IMS expertise, denial/A/R management and hospital professional billing."
+title: "Allergy and Immunology Billing Services | Billed Right"
+description: "Allergy and immunology billing services for allergy testing and immunotherapy units. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/allergy-rcm-services/
 tags: [specialty]
 ---
 
-# Allergy & Immunology Revenue Cycle Management | Billed Right
+# Allergy and Immunology Billing Services | Billed Right
 
-15+ years of Allergy & Immunology RCM experience with immunotherapy billing, eClinicalWorks and IMS expertise, denial/A/R management and hospital professional billing.
+Allergy and immunology billing services for allergy testing and immunotherapy units. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - A Real Allergy & Immunology Client's Revenue-Cycle Turnaround

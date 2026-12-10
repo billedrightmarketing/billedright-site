@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Urgent Care Revenue Cycle Management & Billing | Billed Right"
-description: "Urgent Care RCM since 2010 with walk-in verification, facility and professional billing, Workers' Comp and auto claims, multi-location experience and specialty EMR expertise."
+title: "Urgent Care Billing Services | Billed Right"
+description: "Urgent care billing services for high volume, S-codes and same-day procedures. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/urgent-care-rcm-services/
 tags: [specialty]
 ---
 
-# Urgent Care Revenue Cycle Management & Billing | Billed Right
+# Urgent Care Billing Services | Billed Right
 
-Urgent Care RCM since 2010 with walk-in verification, facility and professional billing, Workers' Comp and auto claims, multi-location experience and specialty EMR expertise.
+Urgent care billing services for high volume, S-codes and same-day procedures. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Urgent Care Organizations Can Expect From Billed Right

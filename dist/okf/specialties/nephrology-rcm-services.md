@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Nephrology Revenue Cycle Management & Billing | Billed Right"
-description: "Nephrology RCM for CKD, ESRD, dialysis/MCP, procedures, transplant-related services and complex payer workflows. 15+ years of Nephrology experience."
+title: "Nephrology Billing Services | Billed Right"
+description: "Nephrology billing services for ESRD monthly capitation and dialysis. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/nephrology-rcm-services/
 tags: [specialty]
 ---
 
-# Nephrology Revenue Cycle Management & Billing | Billed Right
+# Nephrology Billing Services | Billed Right
 
-Nephrology RCM for CKD, ESRD, dialysis/MCP, procedures, transplant-related services and complex payer workflows. 15+ years of Nephrology experience.
+Nephrology billing services for ESRD monthly capitation and dialysis. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - Nephrology RCM Experience From Independent Groups to Enterprise Organizations

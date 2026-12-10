@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Behavioral Health Revenue Cycle Management & Billing | Billed Right"
-description: "Behavioral Health RCM backed by 10+ years of Billed Right experience, specialty EMR expertise, denial/A/R management, practical automation and executive financial visibility."
+title: "Mental Health Billing Services | Billed Right"
+description: "Mental health billing services for therapy sessions, carve-outs and telehealth. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/behavioral-health-rcm-services/
 tags: [specialty]
 ---
 
-# Behavioral Health Revenue Cycle Management & Billing | Billed Right
+# Mental Health Billing Services | Billed Right
 
-Behavioral Health RCM backed by 10+ years of Billed Right experience, specialty EMR expertise, denial/A/R management, practical automation and executive financial visibility.
+Mental health billing services for therapy sessions, carve-outs and telehealth. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Behavioral Health Organizations Can Expect From Billed Right

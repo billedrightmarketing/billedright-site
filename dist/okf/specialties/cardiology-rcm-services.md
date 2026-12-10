@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Cardiology Revenue Cycle Management & Billing Services | Billed Right"
-description: "Cardiology RCM for independent, growing, multi-location and PE-backed organizations. Improve A/R, denials, payer visibility and revenue-cycle performance with Billed Right."
+title: "Cardiology Billing Services | Billed Right"
+description: "Cardiology billing services for echo, nuclear, cath lab and device billing. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/cardiology-rcm-services/
 tags: [specialty]
 ---
 
-# Cardiology Revenue Cycle Management & Billing Services | Billed Right
+# Cardiology Billing Services | Billed Right
 
-Cardiology RCM for independent, growing, multi-location and PE-backed organizations. Improve A/R, denials, payer visibility and revenue-cycle performance with Billed Right.
+Cardiology billing services for echo, nuclear, cath lab and device billing. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Cardiology Organizations Can Expect From Billed Right

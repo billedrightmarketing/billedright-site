@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Psychiatry Revenue Cycle Management Services | Billed Right"
-description: "Improve Psychiatry revenue-cycle performance with Billed Right. Serving Psychiatry practices since 2006 with RCM, denial management, A/R expertise, analytics and scalable revenue operations."
+title: "Psychiatric Billing Services | Billed Right"
+description: "Psychiatric billing services for E/M with psychotherapy add-ons and medication management. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/psychiatry-rcm-services/
 tags: [specialty]
 ---
 
-# Psychiatry Revenue Cycle Management Services | Billed Right
+# Psychiatric Billing Services | Billed Right
 
-Improve Psychiatry revenue-cycle performance with Billed Right. Serving Psychiatry practices since 2006 with RCM, denial management, A/R expertise, analytics and scalable revenue operations.
+Psychiatric billing services for E/M with psychotherapy add-ons and medication management. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Psychiatry Organizations Can Expect From Billed Right

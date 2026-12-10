@@ -1,12 +1,12 @@
 ---
 type: CaseStudyPage
-title: "Credentialing Case Study: 75% Approved, Zero Rejections | Billed Right"
+title: "Provider Credentialing Case Study | Billed Right"
 description: "See how Billed Right managed credentialing for a multi-provider sleep medicine group across 20+ payers: 75% approved with zero rejections and still in progress."
 resource: https://billedright.com/case-studies/credentialing/
 tags: [case-study]
 ---
 
-# Credentialing Case Study: 75% Approved, Zero Rejections | Billed Right
+# Provider Credentialing Case Study | Billed Right
 
 See how Billed Right managed credentialing for a multi-provider sleep medicine group across 20+ payers: 75% approved with zero rejections and still in progress.
 

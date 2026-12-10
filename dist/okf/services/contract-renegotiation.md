@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Payer Contract Renegotiation Services | Billed Right"
+title: "Payer Contract Negotiation Services | Billed Right"
 description: "Maximize payer reimbursements with Billed Right: payer contract analysis, benchmarking against Medicare fee schedules, and renegotiation strategy since 2006."
 resource: https://billedright.com/services/contract-renegotiation/
 tags: [service]
 ---
 
-# Payer Contract Renegotiation Services | Billed Right
+# Payer Contract Negotiation Services | Billed Right
 
 Maximize payer reimbursements with Billed Right: payer contract analysis, benchmarking against Medicare fee schedules, and renegotiation strategy since 2006.
 

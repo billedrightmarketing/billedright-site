@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Pulmonary Medicine Medical Billing & RCM Services | Billed Right"
-description: "Stop losing revenue on bundled pulmonary function testing claims with Billed Right’s pulmonary billing expertise since 2006."
+title: "Pulmonology Billing Services | Billed Right"
+description: "Pulmonology billing services for PFTs, sleep studies and critical care. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/pulmonary-rcm-services/
 tags: [specialty]
 ---
 
-# Pulmonary Medicine Medical Billing & RCM Services | Billed Right
+# Pulmonology Billing Services | Billed Right
 
-Stop losing revenue on bundled pulmonary function testing claims with Billed Right’s pulmonary billing expertise since 2006.
+Pulmonology billing services for PFTs, sleep studies and critical care. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - Results Reflected in Our KPIs

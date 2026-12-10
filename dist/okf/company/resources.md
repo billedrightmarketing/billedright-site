@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Free Resource Center: Billing Calculators & Guides | Billed Right"
-description: "No email gate to browse. Run the numbers with Billed Right's free RCM health check, A/R recovery estimator, denial impact calculator, and profitability scorecard."
+title: "Free Medical Billing Calculators & Guides | Billed Right"
+description: "Free calculators and checklists: denial impact, A/R recovery, outsourcing cost and practice profitability. Get your numbers in minutes."
 resource: https://billedright.com/resources/
 tags: [company]
 ---
 
-# Free Resource Center: Billing Calculators & Guides | Billed Right
+# Free Medical Billing Calculators & Guides | Billed Right
 
-No email gate to browse. Run the numbers with Billed Right's free RCM health check, A/R recovery estimator, denial impact calculator, and profitability scorecard.
+Free calculators and checklists: denial impact, A/R recovery, outsourcing cost and practice profitability. Get your numbers in minutes.
 
 ## On This Page
 - Want a specialist to walk through the numbers with you?

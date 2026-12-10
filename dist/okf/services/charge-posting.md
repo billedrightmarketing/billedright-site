@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Charge Posting Services for Medical Practices | Billed Right"
+title: "Medical Charge Entry Services | Billed Right"
 description: "Accurate, timely charge posting from Billed Right: error-free charge entry, super bill processing, and clean claim submission since 2006."
 resource: https://billedright.com/services/charge-posting/
 tags: [service]
 ---
 
-# Charge Posting Services for Medical Practices | Billed Right
+# Medical Charge Entry Services | Billed Right
 
 Accurate, timely charge posting from Billed Right: error-free charge entry, super bill processing, and clean claim submission since 2006.
 

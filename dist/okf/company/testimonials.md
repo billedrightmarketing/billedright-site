@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Client Testimonials | Billed Right Medical Billing"
-description: "See what healthcare practices across the US say about working with Billed Right: real testimonials from physicians, practice administrators, and CEOs."
+title: "Billed Right Reviews: Client Testimonials From Physicians"
+description: "Read and watch what physicians and practice administrators say about Billed Right billing, denial follow-up and reporting."
 resource: https://billedright.com/testimonials/
 tags: [company]
 ---
 
-# Client Testimonials | Billed Right Medical Billing
+# Billed Right Reviews: Client Testimonials From Physicians
 
-See what healthcare practices across the US say about working with Billed Right: real testimonials from physicians, practice administrators, and CEOs.
+Read and watch what physicians and practice administrators say about Billed Right billing, denial follow-up and reporting.
 
 ## On This Page
 - Video testimonials from our clients.

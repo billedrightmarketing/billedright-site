@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "About Billed Right | Medical Billing & RCM Experts Since 2006"
-description: "In 2006, Billed Right set out to fix medical billing by listening to doctors first. Meet the leadership team and see the awards behind 20+ years of RCM experience."
+title: "About Billed Right | Medical Billing and Coding Company"
+description: "Since 2006 Billed Right has helped US practices get paid faster. Meet the team, our certifications and how we work with physicians."
 resource: https://billedright.com/about/
 tags: [company]
 ---
 
-# About Billed Right | Medical Billing & RCM Experts Since 2006
+# About Billed Right | Medical Billing and Coding Company
 
-In 2006, Billed Right set out to fix medical billing by listening to doctors first. Meet the leadership team and see the awards behind 20+ years of RCM experience.
+Since 2006 Billed Right has helped US practices get paid faster. Meet the team, our certifications and how we work with physicians.
 
 ## On This Page
 - Get to Know Your Experts

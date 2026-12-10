@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Leadership Team | Billed Right"
-description: "Meet the leadership team behind Billed Right, healthcare RCM and billing experts with decades of experience serving medical practices since 2006."
+title: "Billed Right Leadership Team"
+description: "Meet the leaders behind Billed Right medical billing and revenue cycle operations."
 resource: https://billedright.com/leadership/
 tags: [company]
 ---
 
-# Leadership Team | Billed Right
+# Billed Right Leadership Team
 
-Meet the leadership team behind Billed Right, healthcare RCM and billing experts with decades of experience serving medical practices since 2006.
+Meet the leaders behind Billed Right medical billing and revenue cycle operations.
 
 ## On This Page
 - Saurin Patel

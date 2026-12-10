@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Credentialing as a Service for Medical Groups | Billed Right"
+title: "Medical Credentialing Services for Providers | Billed Right"
 description: "Billed Right provides fully managed Credentialing as a Service for growing medical groups, including payer enrollment, CAQH, re-credentialing, monitoring, hospital privileges and multi-location support."
 resource: https://billedright.com/services/credentialing/
 tags: [service]
 ---
 
-# Credentialing as a Service for Medical Groups | Billed Right
+# Medical Credentialing Services for Providers | Billed Right
 
 Billed Right provides fully managed Credentialing as a Service for growing medical groups, including payer enrollment, CAQH, re-credentialing, monitoring, hospital privileges and multi-location support.
 

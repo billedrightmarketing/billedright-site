@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "AAPC-Certified Medical Coding Services | Billed Right"
+title: "Medical Coding Services by Certified Coders | Billed Right"
 description: "Accurate medical coding from Billed Right’s AAPC-certified coders: CPT and ICD-10 coding, modifier review, and coding education for medical practices since 2006."
 resource: https://billedright.com/services/medical-coding/
 tags: [service]
 ---
 
-# AAPC-Certified Medical Coding Services | Billed Right
+# Medical Coding Services by Certified Coders | Billed Right
 
 Accurate medical coding from Billed Right’s AAPC-certified coders: CPT and ICD-10 coding, modifier review, and coding education for medical practices since 2006.
 

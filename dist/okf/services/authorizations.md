@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Prior Authorization and Referral Services | Billed Right"
+title: "Prior Authorization Services | Billed Right"
 description: "Reduce auth delays and denials with Billed Right: prior authorization submission, tracking, and referral management for medical practices since 2006."
 resource: https://billedright.com/services/authorizations/
 tags: [service]
 ---
 
-# Prior Authorization and Referral Services | Billed Right
+# Prior Authorization Services | Billed Right
 
 Reduce auth delays and denials with Billed Right: prior authorization submission, tracking, and referral management for medical practices since 2006.
 

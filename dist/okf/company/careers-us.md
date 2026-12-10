@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Careers US | Join the Billed Right Team"
-description: "Join the Billed Right team in the US: a purpose-driven healthcare RCM company with a culture built on growth, innovation, and supporting each other."
+title: "Medical Billing Jobs in the US | Careers at Billed Right"
+description: "Explore medical billing, coding and RCM jobs at Billed Right. See open roles, benefits and how to apply."
 resource: https://billedright.com/careers-us/
 tags: [company]
 ---
 
-# Careers US | Join the Billed Right Team
+# Medical Billing Jobs in the US | Careers at Billed Right
 
-Join the Billed Right team in the US: a purpose-driven healthcare RCM company with a culture built on growth, innovation, and supporting each other.
+Explore medical billing, coding and RCM jobs at Billed Right. See open roles, benefits and how to apply.
 
 ## On This Page
 - What's the best thing about working at Billed Right?

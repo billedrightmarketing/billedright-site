@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Medical Billing Payment Posting Services | Billed Right"
+title: "Payment Posting Services for Medical Billing | Billed Right"
 description: "Accurate, timely payment posting from Billed Right: EOB processing, EFT and paper check posting, and real-time reconciliation since 2006."
 resource: https://billedright.com/services/payment-posting/
 tags: [service]
 ---
 
-# Medical Billing Payment Posting Services | Billed Right
+# Payment Posting Services for Medical Billing | Billed Right
 
 Accurate, timely payment posting from Billed Right: EOB processing, EFT and paper check posting, and real-time reconciliation since 2006.
 

@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Vascular Surgery Revenue Cycle Management & Billing | Billed Right"
-description: "Vascular RCM since 2010 with cath-lab and procedure billing, office and hospital professional billing, arterial/venous expertise and specialty EMR experience."
+title: "Vascular Surgery Billing Services | Billed Right"
+description: "Vascular surgery billing services for endovascular procedures and global periods. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/vascular-surgery-rcm-services/
 tags: [specialty]
 ---
 
-# Vascular Surgery Revenue Cycle Management & Billing | Billed Right
+# Vascular Surgery Billing Services | Billed Right
 
-Vascular RCM since 2010 with cath-lab and procedure billing, office and hospital professional billing, arterial/venous expertise and specialty EMR experience.
+Vascular surgery billing services for endovascular procedures and global periods. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - Real Experience Across Different Vascular Practice Environments

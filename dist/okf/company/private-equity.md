@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Revenue Cycle Operating Partner for Healthcare Private Equity | Billed Right"
-description: "Billed Right helps healthcare PE firms and portfolio companies assess, standardize, integrate and scale revenue-cycle operations across multi-site and multi-provider organizations."
+title: "Private Equity RCM Partner for Platforms | Billed Right"
+description: "Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms."
 resource: https://billedright.com/private-equity/
 tags: [company]
 ---
 
-# Revenue Cycle Operating Partner for Healthcare Private Equity | Billed Right
+# Private Equity RCM Partner for Platforms | Billed Right
 
-Billed Right helps healthcare PE firms and portfolio companies assess, standardize, integrate and scale revenue-cycle operations across multi-site and multi-provider organizations.
+Revenue cycle diligence, post-acquisition integration and portfolio-level reporting for PE-backed physician platforms.
 
 ## On This Page
 - Revenue Cycle Performance Can Influence More Than Collections

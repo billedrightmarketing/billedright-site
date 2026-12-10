@@ -1,13 +1,13 @@
 ---
 type: WebPage
-title: "Blog | Medical Billing Insights From Billed Right"
-description: "Practical guides, coding updates, denial management strategies, and revenue cycle tips written by Billed Right's billing and coding experts."
+title: "Medical Billing and RCM Blog | Billed Right"
+description: "Practical guides on denials, coding, credentialing, A/R and specialty billing from the Billed Right team."
 resource: https://billedright.com/blog/
 tags: [blog]
 ---
 
-# Blog | Medical Billing Insights From Billed Right
+# Medical Billing and RCM Blog | Billed Right
 
-Practical guides, coding updates, denial management strategies, and revenue cycle tips written by Billed Right's billing and coding experts.
+Practical guides on denials, coding, credentialing, A/R and specialty billing from the Billed Right team.
 
 [View live page](https://billedright.com/blog/)

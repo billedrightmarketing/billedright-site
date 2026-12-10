@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Rheumatology Revenue Cycle Management & Billing | Billed Right"
-description: "Rheumatology RCM since 2008 with infusion billing, hospital professional billing, eClinicalWorks expertise, denial/A/R management and intelligent revenue-cycle workflows."
+title: "Rheumatology Billing Services | Billed Right"
+description: "Rheumatology billing services for infusions, biologics and J-codes. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/rheumatology-rcm-services/
 tags: [specialty]
 ---
 
-# Rheumatology Revenue Cycle Management & Billing | Billed Right
+# Rheumatology Billing Services | Billed Right
 
-Rheumatology RCM since 2008 with infusion billing, hospital professional billing, eClinicalWorks expertise, denial/A/R management and intelligent revenue-cycle workflows.
+Rheumatology billing services for infusions, biologics and J-codes. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Rheumatology Practices Can Expect From Billed Right

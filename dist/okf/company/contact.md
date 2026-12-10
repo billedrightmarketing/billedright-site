@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Contact Us | Billed Right"
-description: "Schedule a discovery call with a Billed Right specialist. We'll learn about your practice and recommend the right next step, often an AR Rescue engagement or a Financial Assessment."
+title: "Contact Billed Right | Talk to a Medical Billing Expert"
+description: "Call (407)-217-9281 or send a message. A billing specialist responds within one business day. Longwood, Florida."
 resource: https://billedright.com/contact/
 tags: [company]
 ---
 
-# Contact Us | Billed Right
+# Contact Billed Right | Talk to a Medical Billing Expert
 
-Schedule a discovery call with a Billed Right specialist. We'll learn about your practice and recommend the right next step, often an AR Rescue engagement or a Financial Assessment.
+Call (407)-217-9281 or send a message. A billing specialist responds within one business day. Longwood, Florida.
 
 ## On This Page
 - Start with a real conversation, not a sales pitch.

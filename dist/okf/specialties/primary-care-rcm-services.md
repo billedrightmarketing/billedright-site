@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Primary Care Revenue Cycle Management & Billing | Billed Right"
-description: "Primary Care RCM since 2006 for small to large practices. FFS and managed-care support, coding audits, provider education, eCW expertise and intelligent workflows."
+title: "Primary Care Billing Services | Billed Right"
+description: "Primary care billing services for preventive visits, CCM/RPM and annual wellness billing. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/primary-care-rcm-services/
 tags: [specialty]
 ---
 
-# Primary Care Revenue Cycle Management & Billing | Billed Right
+# Primary Care Billing Services | Billed Right
 
-Primary Care RCM since 2006 for small to large practices. FFS and managed-care support, coding audits, provider education, eCW expertise and intelligent workflows.
+Primary care billing services for preventive visits, CCM/RPM and annual wellness billing. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Primary Care Organizations Can Expect From Billed Right

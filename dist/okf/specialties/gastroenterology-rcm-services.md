@@ -1,14 +1,14 @@
 ---
 type: SpecialtyPage
-title: "Gastroenterology Revenue Cycle Management & Billing | Billed Right"
-description: "Gastroenterology RCM since 2006 across office, hospital, endoscopy, colonoscopy, procedures, surgery and pathology professional billing."
+title: "Gastroenterology Billing Services | Billed Right"
+description: "Gastroenterology billing services for screening vs diagnostic colonoscopy and ASC claims. Specialty-trained billers, fewer denials and clear monthly reporting."
 resource: https://billedright.com/specialties/gastroenterology-rcm-services/
 tags: [specialty]
 ---
 
-# Gastroenterology Revenue Cycle Management & Billing | Billed Right
+# Gastroenterology Billing Services | Billed Right
 
-Gastroenterology RCM since 2006 across office, hospital, endoscopy, colonoscopy, procedures, surgery and pathology professional billing.
+Gastroenterology billing services for screening vs diagnostic colonoscopy and ASC claims. Specialty-trained billers, fewer denials and clear monthly reporting.
 
 ## On This Page
 - What Gastroenterology Leaders Should Expect From a Disciplined Revenue Cycle

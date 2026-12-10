@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Medical Billing Services by EMR Platform | Billed Right"
+title: "Medical Billing in Your Existing EHR | Billed Right"
 description: "Billed Right works inside your existing EMR: eClinicalWorks, AthenaHealth, Central Reach, and IMS. No system change, no migration, no disruption."
 resource: https://billedright.com/services/emr-billing-platforms/
 tags: [service]
 ---
 
-# Medical Billing Services by EMR Platform | Billed Right
+# Medical Billing in Your Existing EHR | Billed Right
 
 Billed Right works inside your existing EMR: eClinicalWorks, AthenaHealth, Central Reach, and IMS. No system change, no migration, no disruption.
 

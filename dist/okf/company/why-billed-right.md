@@ -1,14 +1,14 @@
 ---
 type: WebPage
-title: "Why Choose Billed Right for Revenue Cycle Management?"
-description: "Discover why healthcare organizations choose Billed Right for specialty RCM expertise, accountable service, Intelligent RCM, Data-to-Decisions and scalable revenue-cycle execution."
+title: "Why Outsource Medical Billing to Billed Right"
+description: "Comparing medical billing outsourcing companies? See how Billed Right cuts denials, speeds payment and reports results you can verify."
 resource: https://billedright.com/why-billed-right/
 tags: [company]
 ---
 
-# Why Choose Billed Right for Revenue Cycle Management?
+# Why Outsource Medical Billing to Billed Right
 
-Discover why healthcare organizations choose Billed Right for specialty RCM expertise, accountable service, Intelligent RCM, Data-to-Decisions and scalable revenue-cycle execution.
+Comparing medical billing outsourcing companies? See how Billed Right cuts denials, speeds payment and reports results you can verify.
 
 ## On This Page
 - What Should You Expect From an RCM Partner?

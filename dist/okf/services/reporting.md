@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Medical Billing Reporting Services | Billed Right"
+title: "Medical Billing Reporting and RCM Analytics | Billed Right"
 description: "Clear, actionable medical billing reports from Billed Right: weekly, monthly, and quarterly reporting on charges, revenue, aging, and denials since 2006."
 resource: https://billedright.com/services/reporting/
 tags: [service]
 ---
 
-# Medical Billing Reporting Services | Billed Right
+# Medical Billing Reporting and RCM Analytics | Billed Right
 
 Clear, actionable medical billing reports from Billed Right: weekly, monthly, and quarterly reporting on charges, revenue, aging, and denials since 2006.
 

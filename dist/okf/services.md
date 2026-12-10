@@ -1,14 +1,14 @@
 ---
 type: ServicePage
-title: "RCM & Medical Billing Services | Billed Right"
-description: "From charge entry to payment posting, every step of your revenue cycle handled by specialty-trained billing experts. Explore Billed Right's full suite of RCM services, including Credentialing as a Service."
+title: "Revenue Cycle Management Services | Billed Right"
+description: "End-to-end revenue cycle management services: eligibility, coding, claims, denials, payment posting and A/R follow-up by specialty-trained teams."
 resource: https://billedright.com/services/
 tags: [service]
 ---
 
-# RCM & Medical Billing Services | Billed Right
+# Revenue Cycle Management Services | Billed Right
 
-From charge entry to payment posting, every step of your revenue cycle handled by specialty-trained billing experts. Explore Billed Right's full suite of RCM services, including Credentialing as a Service.
+End-to-end revenue cycle management services: eligibility, coding, claims, denials, payment posting and A/R follow-up by specialty-trained teams.
 
 ## On This Page
 - Tell us where you're losing revenue. We'll fix it.

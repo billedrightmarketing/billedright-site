@@ -1,12 +1,12 @@
 ---
 type: ServicePage
-title: "Medical Billing Denial Management Services | Billed Right"
+title: "Denial Management Services | Billed Right"
 description: "Recover denied claims and reduce future denials with Billed Right — systematic denial management, appeals, and root cause analysis since 2006."
 resource: https://billedright.com/services/denial-management/
 tags: [service]
 ---
 
-# Medical Billing Denial Management Services | Billed Right
+# Denial Management Services | Billed Right
 
 Recover denied claims and reduce future denials with Billed Right — systematic denial management, appeals, and root cause analysis since 2006.
 
