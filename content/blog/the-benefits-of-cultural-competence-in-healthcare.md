@@ -29,9 +29,7 @@ Healthcare organizations are instrumental in this process by providing resources
 
 Training can encompass various aspects, including cultural awareness, communication, and respectful engagement with patients from different cultural backgrounds, ultimately resulting in a more inclusive and effective healthcare environment.
 
-[The [American Hospital Association](https://www.aha.org/) has created an extensive write-up on “Becoming a Culturally Competent Health Care Organization,” and readers interested in delving deeper into this topic can download the document below to gain valuable insights and guidance on fostering cultural competence within healthcare organizations.
-
-[](https://billedright.com/wp-content/uploads/2023/10/becoming-culturally-competent-health-care-organization.pdf)
+The [American Hospital Association](https://www.aha.org/) has published an extensive write-up on “Becoming a Culturally Competent Health Care Organization,” with practical guidance on fostering cultural competence within healthcare organizations.
 
 ### Benefits of Cultural Competence
 
