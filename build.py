@@ -496,7 +496,8 @@ def render_blog_archive(all_posts: list) -> tuple:
             f'{html.escape(category, quote=True)}</button>'
         )
 
-    cards = [render_blog_card(post, featured=(i == 0)) for i, post in enumerate(posts)]
+    # All cards share one size so the archive grid stays even.
+    cards = [render_blog_card(post, featured=False) for post in posts]
     return "".join(buttons), "\n".join(cards)
 
 
